@@ -1,15 +1,343 @@
 {
-  "updatedAt": "2026-12-04T09:44:16.235794+00:00",
+  "updatedAt": "2026-12-04T18:26:06.324612+00:00",
   "failedSources": [
     "Formula 1"
   ],
   "items": [
     {
+      "title": "Mercedes reveal 'urgent focus of attention' after alarming loss of pace",
+      "link": "https://racingnews365.com/mercedes-reveal-urgent-focus-of-attention-after-alarming-loss-of-pace",
+      "source": "RacingNews365",
+      "pubDate": "2026-12-04T17:50:00+00:00",
+      "summary": "Mercedes were well off the front-running pace from Red Bull and McLaren in the first two free practice sessions at the Abu Dhabi Grand Prix, a staggering turnaround from last weekend.",
+      "imageUrl": null
+    },
+    {
+      "title": "Isack Hadjar voices Red Bull 'almost crashed' concern in Abu Dhabi",
+      "link": "https://racingnews365.com/isack-hadjar-voices-red-bull-almost-crashed-concern-in-abu-dhabi",
+      "source": "RacingNews365",
+      "pubDate": "2026-12-04T17:04:00+00:00",
+      "summary": "Isack Hadjar had a tough day at the office on Friday in Abu Dhabi.",
+      "imageUrl": null
+    },
+    {
+      "title": "How Stroll activating pit limiter caused “hairy moment” with Piastri in Abu Dhabi GP practice",
+      "link": "https://www.autosport.com/f1/news/pit-limiter-mishap-caused-lance-strolls-hairy-moment-with-oscar-piastri/10880518/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
+      "source": "Autosport",
+      "pubDate": "2026-12-04T16:46:36+00:00",
+      "summary": "In an otherwise uneventful Formula 1 second practice session at the Abu Dhabi Grand Prix, Lance Stroll provided quite a scare on Friday afternoon.<br>The Canadian complained over the team radio about an issue with his throttle pedal and the Honda power unit, before Oscar Piastri only narrowly managed to avoid him after Turn 2.<br>Piastri wanted to pass the extremely slow-moving Aston Martin on ...<a class='more' href='https://www.autosport.com/f1/news/pit-limiter-mishap-caused-lance-strolls-hairy-moment-with-oscar-piastri/10880518/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk'>Keep reading</a>",
+      "imageUrl": "https://cdn-1.motorsport.com/images/amp/0Zq8NqN6/s6/lance-stroll-aston-martin-raci-2.jpg"
+    },
+    {
+      "title": "Pit-limiter mishap caused Lance Stroll’s “hairy moment” with Oscar Piastri",
+      "link": "https://www.motorsport.com/f1/news/pit-limiter-mishap-caused-lance-strolls-hairy-moment-with-oscar-piastri/10880512/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "source": "Motorsport.com",
+      "pubDate": "2026-12-04T16:43:31+00:00",
+      "summary": "In an otherwise uneventful Formula 1 practice session at the Abu Dhabi Grand Prix, Lance Stroll provided quite a scare on Friday afternoon.<br>The Canadian complained over the team radio about an issue with his throttle pedal and the Honda power unit, before Oscar Piastri only narrowly managed to avoid him after Turn 2.<br>Piastri wanted to pass the extremely slow-moving Aston Martin on the right ...<a class='more' href='https://www.motorsport.com/f1/news/pit-limiter-mishap-caused-lance-strolls-hairy-moment-with-oscar-piastri/10880512/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www'>Keep reading</a>",
+      "imageUrl": "https://cdn-1.motorsport.com/images/amp/6b8ZeDn2/s6/lance-stroll-aston-martin-raci.jpg"
+    },
+    {
+      "title": "Red Bull surprised by McLaren's pace in Abu Dhabi GP practice",
+      "link": "https://www.autosport.com/f1/news/we-need-to-find-something-extra-red-bull-surprised-by-mclarens-pace-in-abu-dhabi/10880504/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
+      "source": "Autosport",
+      "pubDate": "2026-12-04T16:16:24+00:00",
+      "summary": "Of the four top teams in Formula 1, only two still have something to fight for during the final weekend in Abu Dhabi.<br>Red Bull and McLaren are battling for third place in the constructors’ championship, with the winner set to receive more than $10million in additional prize money, while the loser will benefit from more wind tunnel and CFD time.<br>Both teams have made a strong start to the ...<a class='more' href='https://www.autosport.com/f1/news/we-need-to-find-something-extra-red-bull-surprised-by-mclarens-pace-in-abu-dhabi/10880504/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk'>Keep reading</a>",
+      "imageUrl": "https://cdn-1.motorsport.com/images/amp/Y9lNOr82/s6/isack-hadjar-red-bull-racing-2.jpg"
+    },
+    {
+      "title": "\"We need to find something extra\" – Red Bull surprised by McLaren's pace in Abu Dhabi",
+      "link": "https://www.motorsport.com/f1/news/we-need-to-find-something-extra-red-bull-surprised-by-mclarens-pace-in-abu-dhabi/10880488/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "source": "Motorsport.com",
+      "pubDate": "2026-12-04T16:12:42+00:00",
+      "summary": "Of the four top teams in Formula 1, only two still have something to fight for during the final weekend in Abu Dhabi.<br>Red Bull and McLaren are battling for third place in the constructors’ championship, with the winner set to receive more than $10million in additional prize money, while the loser will benefit from more wind tunnel and CFD time.<br>Both teams have made a strong start to the ...<a class='more' href='https://www.motorsport.com/f1/news/we-need-to-find-something-extra-red-bull-surprised-by-mclarens-pace-in-abu-dhabi/10880488/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www'>Keep reading</a>",
+      "imageUrl": "https://cdn-1.motorsport.com/images/amp/6zoDZA70/s6/max-verstappen-red-bull-racing.jpg"
+    },
+    {
+      "title": "Lance Stroll learns stewards' verdict after frightening incident",
+      "link": "https://racingnews365.com/lance-stroll-learns-stewards-verdict-after-frightening-incident",
+      "source": "RacingNews365",
+      "pubDate": "2026-12-04T16:09:00+00:00",
+      "summary": "Lance Stroll was summoned to the stewards following an incident involving Oscar Piastri during FP2.",
+      "imageUrl": null
+    },
+    {
+      "title": "Pierre Gasly discovers fate after scary high-speed incident in Abu Dhabi",
+      "link": "https://racingnews365.com/pierre-gasly-discovers-fate-after-scary-high-speed-incident-in-abu-dhabi",
+      "source": "RacingNews365",
+      "pubDate": "2026-12-04T16:02:00+00:00",
+      "summary": "Nico Hulkenberg was left unhappy with Alpine's Pierre Gasly after a close call during FP2 in Abu Dhabi.",
+      "imageUrl": null
+    },
+    {
+      "title": "Toto Wolff softens Cadillac criticism but maintains concern over ownership stability",
+      "link": "https://www.motorsport.com/f1/news/toto-wolff-softens-cadillac-criticism-but-maintains-concern-over-ownership-stability/10880482/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "source": "Motorsport.com",
+      "pubDate": "2026-12-04T15:46:42+00:00",
+      "summary": "Mercedes Formula 1 CEO and team principal Toto Wolff has admitted he may have been \"a bit harsh\" in his criticism of Cadillac's ownership, but says F1 was promised long-term stability when it let the American team in.<br>After the Qatar Grand Prix last weekend, Wolff criticised reports that Cadillac's majority owner, TWG Global, is considering selling at least part of its stake in the team.<br>\"I ...<a class='more' href='https://www.motorsport.com/f1/news/toto-wolff-softens-cadillac-criticism-but-maintains-concern-over-ownership-stability/10880482/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www'>Keep reading</a>",
+      "imageUrl": "https://cdn-1.motorsport.com/images/amp/0kZX99D6/s6/toto-wolff-mercedes-a10880482-b705-2.jpg"
+    },
+    {
+      "title": "Russell not surprised Mercedes ‘a long way off’ the pace in Abu Dhabi",
+      "link": "https://racer.com/2026/12/04/russell-not-surprised-mercedes-a-long-way-off-the-pace-in-abu-dhabi",
+      "source": "RACER",
+      "pubDate": "2026-12-04T15:39:49+00:00",
+      "summary": "George Russell says it’s no surprise Mercedes is “a long way off” the front-runners in practice at the Abu Dhabi Grand Prix, as the circuit does not suit its car.",
+      "imageUrl": "https://cdn-cs-images.racer.com/v3/assets/blte77f57883ea46be1/blt978953cb182a9bbf/6b12dffd175b8e12d54b0f59/GettyImages-2308251754.jpg?environment=live"
+    },
+    {
+      "title": "Norris heads Verstappen in Abu Dhabi practice",
+      "link": "https://www.bbc.co.uk/sport/formula1/articles/cm3vgey1evpxo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport",
+      "pubDate": "2026-12-04T15:19:52+00:00",
+      "summary": "McLaren's Lando Norris is fastest from Red Bull's Max Verstappen in Friday practice at the Abu Dhabi Grand Prix.",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1928/live/a85f0020-efea-11f1-94e8-f5fc2bd6120d.jpg"
+    },
+    {
+      "title": "Fred Vasseur: Lewis Hamilton's Ferrari influence matters but \"he's not chief of strategy\"",
+      "link": "https://www.motorsport.com/f1/news/fred-vasseur-lewis-hamiltons-ferrari-influence-matters-but-hes-not-chief-of-strategy/10880465/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "source": "Motorsport.com",
+      "pubDate": "2026-12-04T15:18:15+00:00",
+      "summary": "Ferrari team principal Fred Vasseur has played down Lewis Hamilton's claims about his influence at the Maranello outfit, insisting the seven-time world champion is \"not the chief designer\".<br>After the Qatar Grand Prix, Hamilton said Ferrari had put the front suspension he asked for on the car, and that Charles Leclerc had followed him onto the brakes he requested.<br>Then, in Thursday's FIA ...<a class='more' href='https://www.motorsport.com/f1/news/fred-vasseur-lewis-hamiltons-ferrari-influence-matters-but-hes-not-chief-of-strategy/10880465/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www'>Keep reading</a>",
+      "imageUrl": "https://cdn-1.motorsport.com/images/amp/YBVjgPnY/s6/frederic-vasseur-ferrari-a10880465-b704-2.jpg"
+    },
+    {
+      "title": "Oscar Piastri opens up on scary Lance Stroll incident: ‘Pretty hairy’",
+      "link": "https://racingnews365.com/oscar-piastri-opens-up-on-scary-lance-stroll-incident-pretty-hairy",
+      "source": "RacingNews365",
+      "pubDate": "2026-12-04T15:16:00+00:00",
+      "summary": "Oscar Piastri took to the grass at high-speed during second practice in Abu Dhabi.",
+      "imageUrl": null
+    },
+    {
+      "title": "FIA grant DTM champion licence as Formula E switch confirmed",
+      "link": "https://racingnews365.com/fia-grant-dtm-champion-licence-as-formula-e-switch-confirmed",
+      "source": "RacingNews365",
+      "pubDate": "2026-12-04T15:01:00+00:00",
+      "summary": "Porsche's quest to take Ayhancan Güven from DTM to Formula E is officially complete.",
+      "imageUrl": null
+    },
+    {
+      "title": "How to follow Abu Dhabi Grand Prix on the BBC",
+      "link": "https://www.bbc.co.uk/sport/formula1/articles/c3x29n5dkr47o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport",
+      "pubDate": "2026-12-04T14:49:30+00:00",
+      "summary": "All the key BBC coverage details for the Abu Dhabi Grand Prix, which takes place from 4 to 6 December.",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d7d5/live/1c2aa670-eff1-11f1-94e8-f5fc2bd6120d.jpg"
+    },
+    {
+      "title": "McLaren reveal 'plan in place' with Red Bull over Gianpiero Lambiase exit",
+      "link": "https://racingnews365.com/mclaren-reveal-agreement-with-red-bull-over-gianpiero-lambiase-exit-plan",
+      "source": "RacingNews365",
+      "pubDate": "2026-12-04T14:49:00+00:00",
+      "summary": "McLaren is eagerly awaiting the arrival of Gianpiero Lambiase from Red Bull.",
+      "imageUrl": null
+    },
+    {
+      "title": "Why Ferrari may not implement Lewis Hamilton's \"rules of engagement\" plan",
+      "link": "https://www.motorsport.com/f1/news/why-ferrari-may-not-implement-lewis-hamiltons-rules-of-engagement-plan/10880439/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "source": "Motorsport.com",
+      "pubDate": "2026-12-04T14:46:06+00:00",
+      "summary": "In last weekend's Formula 1 Qatar Grand Prix, Ferrari openly ordered its drivers to stop racing one another and hold position.<br>It was a highly unusual intervention from the pitwall, triggered for the purpose of securing second place in the constructors' championship, which is worth millions of dollars to Ferrari.<br>Important as the bottom line is, neither driver was happy – either with their ...<a class='more' href='https://www.motorsport.com/f1/news/why-ferrari-may-not-implement-lewis-hamiltons-rules-of-engagement-plan/10880439/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www'>Keep reading</a>",
+      "imageUrl": "https://cdn-1.motorsport.com/images/amp/2GdwZJzY/s6/frederic-vasseur-ferrari.jpg"
+    },
+    {
+      "title": "Norris leads Verstappen in second Abu Dhabi GP practice",
+      "link": "https://racer.com/2026/12/04/norris-leads-verstappen-in-second-abu-dhabi-gp-practice",
+      "source": "RACER",
+      "pubDate": "2026-12-04T14:25:25+00:00",
+      "summary": "Lando Norris ended Friday at the Abu Dhabi Grand Prix with the fastest time at the weekend’s only twilight practice session.",
+      "imageUrl": "https://cdn-cs-images.racer.com/v3/assets/blte77f57883ea46be1/blt4f1933aba591386f/6b12ced04bd60f2a6bd1029a/GettyImages-2308245378.jpg?environment=live"
+    },
+    {
+      "title": "F1 Abu Dhabi GP: Lando Norris leads Max Verstappen in FP2",
+      "link": "https://www.motorsport.com/f1/news/f1-abu-dhabi-gp-fp2-report/10880417/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "source": "Motorsport.com",
+      "pubDate": "2026-12-04T14:11:22+00:00",
+      "summary": "McLaren Formula 1 driver Lando Norris was fastest from Max Verstappen in Free Practice 2 at the Abu Dhabi Grand Prix.<br>The two teams fighting for third in the constructors’ championship – McLaren and Red Bull – are leading the way so far.<br>After an opening session that had been anything but representative – something that also largely applies to the third practice session at Yas Marina ...<a class='more' href='https://www.motorsport.com/f1/news/f1-abu-dhabi-gp-fp2-report/10880417/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www'>Keep reading</a>",
+      "imageUrl": "https://cdn-1.motorsport.com/images/amp/YK159v10/s6/lando-norris-mclaren.jpg"
+    },
+    {
+      "title": "Andrew Benson Q&A: Send us your questions",
+      "link": "https://www.bbc.co.uk/sport/formula1/articles/ckg3y15zje8o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport",
+      "pubDate": "2026-12-04T14:10:57+00:00",
+      "summary": "Our F1 correspondent Andrew Benson is doing a weekly Q&A this season, so get your questions in now.",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0892/live/e16baa60-f8ea-11ef-9e61-71ee71f26eb1.png"
+    },
+    {
+      "title": "F1 stewards forced into fresh investigation after second close call",
+      "link": "https://racingnews365.com/f1-stewards-forced-into-fresh-investigation-after-second-close-call",
+      "source": "RacingNews365",
+      "pubDate": "2026-12-04T14:07:00+00:00",
+      "summary": "Oscar Piastri was lucky to avoid a high-speed shunt after being forced into the run-off area during FP2 in Abu Dhabi.",
+      "imageUrl": null
+    },
+    {
+      "title": "F1 Abu Dhabi GP: Norris leads Verstappen in second practice",
+      "link": "https://www.autosport.com/f1/news/f1-abu-dhabi-gp-fp2-report-10880420/10880420/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
+      "source": "Autosport",
+      "pubDate": "2026-12-04T14:06:20+00:00",
+      "summary": "Lando Norris was almost a tenth and a half faster than Max Verstappen during Formula 1's second practice session for the Abu Dhabi Grand Prix, with the two teams fighting for third in the constructors’ championship – McLaren and Red Bull – leading the way.<br>After an opening session that had been anything but representative – something that also largely applies to the third practice ...<a class='more' href='https://www.autosport.com/f1/news/f1-abu-dhabi-gp-fp2-report-10880420/10880420/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk'>Keep reading</a>",
+      "imageUrl": "https://cdn-1.motorsport.com/images/amp/YN7v57e6/s6/lando-norris-mclaren.jpg"
+    },
+    {
+      "title": "LIVE: Reaction as McLaren strikes back in Abu Dhabi FP2 as fierce Red Bull fight intensifies",
+      "link": "https://racingnews365.com/live-2026-f1-abu-dhabi-grand-prix-free-practice-2",
+      "source": "RacingNews365",
+      "pubDate": "2026-12-04T14:03:00+00:00",
+      "summary": "Follow all the action live from Free Practice 2 ahead of the 2026 F1 Abu Dhabi Grand Prix at the Yas Marina Circuit.",
+      "imageUrl": null
+    },
+    {
+      "title": "Lando Norris gives McLaren early multi-million-dollar edge over Red Bull",
+      "link": "https://racingnews365.com/lando-norris-gives-mclaren-early-milti-million-dollar-edge-over-red-bull",
+      "source": "RacingNews365",
+      "pubDate": "2026-12-04T14:01:00+00:00",
+      "summary": "It looks like it's going to be a close-run thing between McLaren and Red Bull.",
+      "imageUrl": null
+    },
+    {
+      "title": "2026 F1 Abu Dhabi Grand Prix - Free Practice 2 results",
+      "link": "https://racingnews365.com/2026-f1-abu-dhabi-grand-prix-free-practice-2-results",
+      "source": "RacingNews365",
+      "pubDate": "2026-12-04T14:00:00+00:00",
+      "summary": "Check out the full results from the second practice session ahead of this weekend's Abu Dhabi Grand Prix.",
+      "imageUrl": null
+    },
+    {
+      "title": "Scary Abu Dhabi FP2 near-miss prompts F1 stewards investigation",
+      "link": "https://racingnews365.com/scary-abu-dhabi-fp2-near-miss-prompts-f1-stewards-investigation",
+      "source": "RacingNews365",
+      "pubDate": "2026-12-04T13:24:00+00:00",
+      "summary": "A frightening incident during FP2 in Abu Dhabi has seen the stewards spring into action!",
+      "imageUrl": null
+    },
+    {
+      "title": "‘Drivers are traumatised kids’ – Toto Wolff’s theory on managing F1 racers",
+      "link": "https://www.motorsport.com/f1/news/drivers-are-all-traumatised-kids-toto-wolffs-theory-on-managing-f1-drivers/10880407/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "source": "Motorsport.com",
+      "pubDate": "2026-12-04T13:00:37+00:00",
+      "summary": "An awful lot has been said and written in recent weeks – too much, according to Charles Leclerc – about the internal tensions at the Ferrari Formula 1 team.<br>Team principal Frederic Vasseur has repeatedly stressed that individual ambitions must never come at the expense of the team's interests, a point he also emphasised during his conversation with Leclerc and Lewis Hamilton in Sao ...<a class='more' href='https://www.motorsport.com/f1/news/drivers-are-all-traumatised-kids-toto-wolffs-theory-on-managing-f1-drivers/10880407/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www'>Keep reading</a>",
+      "imageUrl": "https://cdn-1.motorsport.com/images/amp/68VWP142/s6/lewis-hamilton-ferrari-toto-wo.jpg"
+    },
+    {
+      "title": "Who paid for the F1 driver dinner in Abu Dhabi?",
+      "link": "https://racingnews365.com/who-paid-for-the-f1-driver-dinner-in-abu-dhabi",
+      "source": "RacingNews365",
+      "pubDate": "2026-12-04T12:45:00+00:00",
+      "summary": "The F1 drivers gathered in Abu Dhabi on Thursday night for a get-together dinner - but who footed the bill?",
+      "imageUrl": null
+    },
+    {
+      "title": "Lewis Hamilton and Charles Leclerc blessed with 'hardwired' defence over Ferrari clashes",
+      "link": "https://racingnews365.com/lewis-hamilton-and-charles-leclerc-blessed-with-hardwired-defence-over-ferrari-clashes",
+      "source": "RacingNews365",
+      "pubDate": "2026-12-04T12:30:00+00:00",
+      "summary": "Lewis Hamilton and Charles Leclerc have had multiple incidents in recent rounds, but Martin Brundle is not wholly surprised to see the Ferrari drivers coming together.",
+      "imageUrl": null
+    },
+    {
+      "title": "2026 Abu Dhabi Grand Prix - F2 Yas Marina Qualifying results",
+      "link": "https://racingnews365.com/2026-abu-dhabi-grand-prix-f2-yas-marina-qualifying-results",
+      "source": "RacingNews365",
+      "pubDate": "2026-12-04T11:38:00+00:00",
+      "summary": "Check out the full results from qualifying for the 2026 FIA Formula 2 round at the Abu Dhabi Grand Prix.",
+      "imageUrl": null
+    },
+    {
+      "title": "Mercedes unveils ultra-rare performance car - and George Russell bought one on the spot",
+      "link": "https://www.motorsport.com/f1/news/unveils-full-w17-livery-world-champions-2026-amg-purespeed-and-george-russell-bought-one-on-the-spot/10880322/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "source": "Motorsport.com",
+      "pubDate": "2026-12-04T11:35:41+00:00",
+      "summary": "Mercedes-AMG had already clinched both 2026 Formula 1 world titles weeks ago, but the Silver Arrows saved their wildest victory lap for the Yas Marina pitstraight.<br>Ahead of Sunday’s season-ending Abu Dhabi Grand Prix, the team unveiled a three-car special edition of the roofless Mercedes-AMG PureSpeed dressed head to toe in its 2026 W17 championship livery - and George Russell did not wait ...<a class='more' href='https://www.motorsport.com/f1/news/unveils-full-w17-livery-world-champions-2026-amg-purespeed-and-george-russell-bought-one-on-the-spot/10880322/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www'>Keep reading</a>",
+      "imageUrl": "https://cdn-1.motorsport.com/images/amp/2dEoeNpY/s6/george-russell-mercedes-a10880322-b708-5.jpg"
+    },
+    {
+      "title": "Mercedes baffled by 'curious FIA attachment' to major 2026 F1 update",
+      "link": "https://racingnews365.com/mercedes-baffled-by-curious-fia-attachment-to-major-2026-f1-update",
+      "source": "RacingNews365",
+      "pubDate": "2026-12-04T11:00:00+00:00",
+      "summary": "Mercedes is running the Macrena rear wing design in Abu Dhabi this weekend, but has been left surprised by how the FIA has policed the concept.",
+      "imageUrl": null
+    },
+    {
+      "title": "Verstappen back on top in first Abu Dhabi GP practice",
+      "link": "https://racer.com/2026/12/04/verstappen-back-on-top-in-first-abu-dhabi-gp-practice",
+      "source": "RACER",
+      "pubDate": "2026-12-04T10:56:51+00:00",
+      "summary": "Max Verstappen topped the opening practice session at the Abu Dhabi Grand Prix for Red Bull ahead of Ferrari’s Charles Leclerc.",
+      "imageUrl": "https://cdn-cs-images.racer.com/v3/assets/blte77f57883ea46be1/blt853c158803bdba6d/6b129f96afd786315ab3fd39/GettyImages-2308215955.jpg?environment=live"
+    },
+    {
+      "title": "Why Mercedes waited until Abu Dhabi to test prototype Macarena wing",
+      "link": "https://www.motorsport.com/f1/news/james-allison-takes-cheeky-swipe-at-the-fia-as-mercedes-debuts-prototype-macarena-wing-in-abu-dhabi/10880341/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "source": "Motorsport.com",
+      "pubDate": "2026-12-04T10:44:59+00:00",
+      "summary": "Mercedes conquered both 2026 Formula 1 world championships without once joining the paddock’s splashiest aerodynamic craze.<br>At Friday’s opening practice for the season-ending Abu Dhabi Grand Prix, however, the Silver Arrows finally rolled out their own \"Macarena wing\" - and technical director James Allison made no secret of why Brackley waited until December.<br>Speaking to Sky Sports F1 ...<a class='more' href='https://www.motorsport.com/f1/news/james-allison-takes-cheeky-swipe-at-the-fia-as-mercedes-debuts-prototype-macarena-wing-in-abu-dhabi/10880341/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www'>Keep reading</a>",
+      "imageUrl": "https://cdn-1.motorsport.com/images/amp/2eZxeKmY/s6/andrea-kimi-antonelli-mercedes-a10880341-b705-2.jpg"
+    },
+    {
+      "title": "F1 Abu Dhabi GP: Max Verstappen leads Ferrari in FP1 despite harder tyres",
+      "link": "https://www.motorsport.com/f1/news/f1-abu-dhabi-gp-fp1-report-10880336/10880336/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "source": "Motorsport.com",
+      "pubDate": "2026-12-04T10:39:52+00:00",
+      "summary": "Max Verstappen topped Free Practice 1 for Formula 1’s Abu Dhabi Grand Prix by more than two tenths over Charles Leclerc and Lewis Hamilton, despite voicing dissatisfaction over team radio.<br>A week after tackling the succession of high-speed corners at Lusail International Circuit, the drivers faced a different challenge in Abu Dhabi on a more balanced circuit.<br>Opening practice in daylight ...<a class='more' href='https://www.motorsport.com/f1/news/f1-abu-dhabi-gp-fp1-report-10880336/10880336/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www'>Keep reading</a>",
+      "imageUrl": "https://cdn-1.motorsport.com/images/amp/YpbAJvJ0/s6/max-verstappen-red-bull-racing.jpg"
+    },
+    {
+      "title": "F1 Abu Dhabi GP: Verstappen comfortably quickest in opening practice",
+      "link": "https://www.autosport.com/f1/news/f1-abu-dhabi-gp-fp1-report-10880338/10880338/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
+      "source": "Autosport",
+      "pubDate": "2026-12-04T10:38:24+00:00",
+      "summary": "Max Verstappen once again voiced his dissatisfaction over the team radio, but was still two and a half tenths faster than Charles Leclerc in Formula 1’s Abu Dhabi Grand Prix opening practice.<br>A week after tackling the succession of high-speed corners at the Lusail International Circuit, the drivers faced a different challenge in Abu Dhabi on a more balanced circuit.<br>The opening practice ...<a class='more' href='https://www.autosport.com/f1/news/f1-abu-dhabi-gp-fp1-report-10880338/10880338/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk'>Keep reading</a>",
+      "imageUrl": "https://cdn-1.motorsport.com/images/amp/YE9E8e5Y/s6/max-verstappen-red-bull-racing.jpg"
+    },
+    {
+      "title": "LIVE: Reaction as Verstappen beats Ferrari drivers to top spot in Abu Dhabi FP1",
+      "link": "https://racingnews365.com/live-2026-f1-abu-dhabi-grand-prix-free-practice-1",
+      "source": "RacingNews365",
+      "pubDate": "2026-12-04T10:33:00+00:00",
+      "summary": "Follow all the action live from Free Practice 1 as the 2026 F1 Abu Dhabi Grand Prix weekend gets underway.",
+      "imageUrl": null
+    },
+    {
+      "title": "Max Verstappen fires warning shot in Abu Dhabi FP1 with ominous Red Bull pace",
+      "link": "https://racingnews365.com/max-verstappen-fires-warning-shot-in-abu-dhabi-fp1-with-ominous-red-bull-pace",
+      "source": "RacingNews365",
+      "pubDate": "2026-12-04T10:31:00+00:00",
+      "summary": "Max Verstappen sent a clear message in the final first free practice session of the F1 season, at the Abu Dhabi Grand Prix.",
+      "imageUrl": null
+    },
+    {
+      "title": "Max Verstappen honours late uncle with touching tribute at F1 Abu Dhabi GP",
+      "link": "https://www.motorsport.com/f1/news/max-verstappen-honours-late-uncle-with-touching-tribute-at-f1-abu-dhabi-gp/10880343/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "source": "Motorsport.com",
+      "pubDate": "2026-12-04T10:30:26+00:00",
+      "summary": "Red Bull Formula 1 driver Max Verstappen is carrying a touching tribute to his late uncle on his helmet at this weekend's Abu Dhabi Grand Prix.<br>Verstappen's uncle Johan died this week. His father Jos shared a photo of him on Instagram on Friday morning, along with the caption: \"So unfair. Rest in peace Johan.\"<br>Verstappen's sister Victoria also paid tribute on Instagram, sharing a photo of ...<a class='more' href='https://www.motorsport.com/f1/news/max-verstappen-honours-late-uncle-with-touching-tribute-at-f1-abu-dhabi-gp/10880343/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www'>Keep reading</a>",
+      "imageUrl": "https://cdn-1.motorsport.com/images/amp/68VwpqD2/s6/max-verstappen-red-bull-racing-a10880343-b707-2.jpg"
+    },
+    {
+      "title": "2026 F1 Abu Dhabi Grand Prix - Free Practice 1 results",
+      "link": "https://racingnews365.com/2026-f1-abu-dhabi-grand-prix-free-practice-1-results",
+      "source": "RacingNews365",
+      "pubDate": "2026-12-04T10:30:00+00:00",
+      "summary": "Check out the full results from the first practice session ahead of this weekend's Abu Dhabi Grand Prix.",
+      "imageUrl": null
+    },
+    {
+      "title": "George Russell picks up F1 drivers' dinner bill after Max Verstappen's \"order the whole menu\" joke",
+      "link": "https://www.motorsport.com/f1/news/george-russell-picks-up-f1-drivers-dinner-bill-after-max-verstappens-order-the-whole-menu-joke/10880330/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "source": "Motorsport.com",
+      "pubDate": "2026-12-04T10:03:05+00:00",
+      "summary": "Four-time Formula 1 champion Max Verstappen joked he would \"order the whole menu\" at the annual drivers' dinner ahead of the Abu Dhabi Grand Prix when Kimi Antonelli shared that he expected to pick up the bill.<br>The question of who would pay the bill came up in Thursday's FIA press conference. Antonelli, who secured his first championship at this year's Mexican Grand Prix, did not try to dodge ...<a class='more' href='https://www.motorsport.com/f1/news/george-russell-picks-up-f1-drivers-dinner-bill-after-max-verstappens-order-the-whole-menu-joke/10880330/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www'>Keep reading</a>",
+      "imageUrl": "https://cdn-1.motorsport.com/images/amp/0rVP7Aq0/s6/max-verstappen-red-bull-racing-a10880330-b708-2.jpg"
+    },
+    {
       "title": "School's out: F1's weary paddock calls time on 2026 at reflective Abu Dhabi GP",
       "link": "https://www.autosport.com/f1/news/schools-out-f1s-weary-paddock-calls-time-on-2026-at-reflective-abu-dhabi-gp/10880319/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
       "source": "Autosport",
       "pubDate": "2026-12-04T09:40:16+00:00",
-      "summary": "With its pomp and oval-stye overtaking bonanza, Las Vegas felt like a natural final chord of the 2026 season. The big prizes having long been decided, the Qatar and Abu Dhabi rounds felt like a season overstaying its welcome – the equivalent of bright lights being turned on in the club at 6am to usher people towards the exit.<br>With everyone tired and weary from a packed season, a few barbs ...<a class='more' href='https://www.autosport.com/f1/news/schools-out-f1s-weary-paddock-calls-time-on-2026-at-reflective-abu-dhabi-gp/10880319/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk'>Keep reading</a>",
+      "summary": "With its pomp and oval-style overtaking bonanza, Las Vegas felt like a natural final chord of the 2026 season. The big prizes having long been decided, the Qatar and Abu Dhabi rounds felt like a season overstaying its welcome – the equivalent of bright lights being turned on in the club at 6am to usher people towards the exit.<br>With everyone tired and weary from a packed season, a few barbs ...<a class='more' href='https://www.autosport.com/f1/news/schools-out-f1s-weary-paddock-calls-time-on-2026-at-reflective-abu-dhabi-gp/10880319/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk'>Keep reading</a>",
       "imageUrl": "https://cdn-1.motorsport.com/images/amp/2y7QaGg6/s6/max-verstappen-red-bull-racing.jpg"
     },
     {
@@ -42,14 +370,6 @@
       "source": "RacingNews365",
       "pubDate": "2026-12-04T08:45:00+00:00",
       "summary": "A close family member of Max Verstappen sadly passed away this week.",
-      "imageUrl": null
-    },
-    {
-      "title": "LIVE: 2026 F1 Abu Dhabi Grand Prix - Free Practice 1",
-      "link": "https://racingnews365.com/live-2026-f1-abu-dhabi-grand-prix-free-practice-1",
-      "source": "RacingNews365",
-      "pubDate": "2026-12-04T08:25:00+00:00",
-      "summary": "Follow all the action live from Free Practice 1 as the 2026 F1 Abu Dhabi Grand Prix weekend gets underway.",
       "imageUrl": null
     },
     {
@@ -437,14 +757,6 @@
       "imageUrl": "https://cdn-1.motorsport.com/images/amp/0a9eXaG0/s6/max-verstappen-red-bull-racing-a10880048-b708-2.jpg"
     },
     {
-      "title": "How to follow Abu Dhabi Grand Prix on the BBC",
-      "link": "https://www.bbc.co.uk/sport/formula1/articles/c3x29n5dkr47o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport",
-      "pubDate": "2026-12-03T10:50:01+00:00",
-      "summary": "All the key BBC coverage details for the Abu Dhabi Grand Prix, which takes place from 4 to 6 December.",
-      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/51fa/live/06c95d00-ef09-11f1-bd44-5519a705eaf5.jpg"
-    },
-    {
       "title": "Toto Wolff says Qatar travel risk matched France: \"Have to trust\" F1 and FIA",
       "link": "https://www.motorsport.com/f1/news/toto-wolff-says-qatar-travel-risk-matched-france-as-he-backs-f1-and-fia-over-middle-east-finale/10879657/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
       "source": "Motorsport.com",
@@ -651,318 +963,6 @@
       "pubDate": "2026-12-02T16:20:00+00:00",
       "summary": "It has remarkably been a decade since Nico Rosberg stunned the world.",
       "imageUrl": null
-    },
-    {
-      "title": "Five things to look out for at F1's Abu Dhabi GP",
-      "link": "https://www.motorsport.com/f1/news/five-things-to-look-out-for-at-f1s-abu-dhabi-gp/10879931/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "source": "Motorsport.com",
-      "pubDate": "2026-12-02T16:05:06+00:00",
-      "summary": "One of the longest seasons in Formula 1 history is finally drawing to a close this weekend with the Abu Dhabi Grand Prix acting as round 23 for 2026.<br>That makes it the second-longest campaign after 2024 and 2025 (both 24 grands prix) with Yas Marina Circuit hosting every season finale since its introduction in 2009.<br>But unlike last year when Max Verstappen, Oscar Piastri and eventual ...<a class='more' href='https://www.motorsport.com/f1/news/five-things-to-look-out-for-at-f1s-abu-dhabi-gp/10879931/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www'>Keep reading</a>",
-      "imageUrl": "https://cdn-1.motorsport.com/images/amp/2Qe8m832/s6/f1-cars-lined-up-at-the-start-.jpg"
-    },
-    {
-      "title": "Max Verstappen sends clear message after major Daytona announcement",
-      "link": "https://racingnews365.com/max-verstappen-sends-clear-message-after-major-daytona-announcement",
-      "source": "RacingNews365",
-      "pubDate": "2026-12-02T15:45:00+00:00",
-      "summary": "Max Verstappen will make his debut in the 2027 Daytona 24 Hours! The four-time Formula 1 world champion will share Verstappen Racing’s Mercedes-AMG GT3 with Jules Gounon and Dani Juncadella. In this video, we bring you their reactions and discuss the circuit, their ambitions and the schedule.\n\nThe Daytona 24 Hours starts on Saturday 30 January 2027 at 19:40 CET, kicking off the IMSA season.",
-      "imageUrl": null
-    },
-    {
-      "title": "Oliver Bearman fires stinging 'eaten alive' criticism after Haas error",
-      "link": "https://racingnews365.com/oliver-bearman-fires-stinging-eaten-alive-criticism-after-haas-error",
-      "source": "RacingNews365",
-      "pubDate": "2026-12-02T15:30:00+00:00",
-      "summary": "Oliver Bearman has fired stinging criticism of Haas's performance in Qatar - as a final race showdown looms large for the team.",
-      "imageUrl": null
-    },
-    {
-      "title": "Max Verstappen names target as Daytona 24 Hours entry made official",
-      "link": "https://racingnews365.com/max-verstappen-names-target-as-daytona-24-hours-entry-made-official",
-      "source": "RacingNews365",
-      "pubDate": "2026-12-02T15:15:00+00:00",
-      "summary": "Max Verstappen and his team-mates have spoken about the Daytona 24 Hours entry for the first time.",
-      "imageUrl": null
-    },
-    {
-      "title": "Verstappen to contest 2027 Daytona 24 Hours with Mercedes",
-      "link": "https://www.autosport.com/imsa/news/verstappen-to-contest-daytona-24-hours-with-mercedes/10879912/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
-      "source": "Autosport",
-      "pubDate": "2026-12-02T15:05:09+00:00",
-      "summary": "It had been on the cards for some time, but is now official: Max Verstappen will compete in the Daytona 24 Hours on the weekend of 28-31 January 2027.<br>The four-time Formula 1 world champion had already hinted at this in the Las Vegas paddock when Autosport asked him about a visit to Daytona ahead of that grand prix.<br>Verstappen indicated that he was exploring the possibility of adding the ...<a class='more' href='https://www.autosport.com/imsa/news/verstappen-to-contest-daytona-24-hours-with-mercedes/10879912/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk'>Keep reading</a>",
-      "imageUrl": "https://cdn-1.motorsport.com/images/amp/6DGgZAxY/s6/max-verstappen-verstappen-raci.jpg"
-    },
-    {
-      "title": "Official: Max Verstappen to race in Daytona 24 Hours with surprise Mercedes team",
-      "link": "https://www.motorsport.com/imsa/news/max-verstappen-confirms-daytona-24-hours-entry-with-surprise-mercedes-team/10879908/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "source": "Motorsport.com",
-      "pubDate": "2026-12-02T15:04:51+00:00",
-      "summary": "It had been on the cards for some time, but is now official: Max Verstappen will compete in the Daytona 24 Hours on the weekend of 28-31 January 2027.<br>The four-time Formula 1 world champion had already hinted at this in the Las Vegas paddock when Motorsport.com asked him about a visit to Daytona ahead of that grand prix.<br>Verstappen indicated that he was exploring the possibility of adding ...<a class='more' href='https://www.motorsport.com/imsa/news/max-verstappen-confirms-daytona-24-hours-entry-with-surprise-mercedes-team/10879908/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www'>Keep reading</a>",
-      "imageUrl": "https://cdn-1.motorsport.com/images/amp/YBVjgvWY/s6/max-verstappen-verstappen-raci.jpg"
-    },
-    {
-      "title": "Max Verstappen Daytona 24 Hours entry confirmed",
-      "link": "https://racingnews365.com/max-verstappen-daytona-24-hours-entry-confirmed",
-      "source": "RacingNews365",
-      "pubDate": "2026-12-02T15:01:00+00:00",
-      "summary": "Max Verstappen will be busy racing in the Daytona 24 Hours in January!",
-      "imageUrl": null
-    },
-    {
-      "title": "Full driver line-ups for 2026 post-Abu Dhabi Grand Prix F1 test",
-      "link": "https://racingnews365.com/full-driver-line-ups-for-2026-post-abu-dhabi-grand-prix-f1-test",
-      "source": "RacingNews365",
-      "pubDate": "2026-12-02T14:10:00+00:00",
-      "summary": "Check out the full driver line-ups for the post-2026 F1 Abu Dhabi GP test.",
-      "imageUrl": null
-    },
-    {
-      "title": "McLaren’s Stella sees Mercedes’ Qatar dominance as cause for 2027 concern",
-      "link": "https://racer.com/2026/12/02/mclaren-s-stella-sees-mercedes-qatar-dominance-as-cause-for-2027-concern",
-      "source": "RACER",
-      "pubDate": "2026-12-02T13:35:13+00:00",
-      "summary": "“While the trajectory is very encouraging, it’s clear that for next year we need to take a step forward if we want to be in condition to beat Mercedes.”",
-      "imageUrl": "https://cdn-cs-images.racer.com/v3/assets/blte77f57883ea46be1/bltf2d07eda0b754116/6b10214380e54129cb47cb44/GettyImages-2304007797.jpg?environment=live"
-    },
-    {
-      "title": "Max Verstappen to miss annual F1 test as Red Bull confirm driver changes",
-      "link": "https://racingnews365.com/max-verstappen-to-miss-annual-f1-test-as-red-bull-confirm-driver-changes",
-      "source": "RacingNews365",
-      "pubDate": "2026-12-02T13:23:00+00:00",
-      "summary": "This weekend is the last you will see of Max Verstappen until 2027.",
-      "imageUrl": null
-    },
-    {
-      "title": "Cadillac name Formula E driver as Colton Herta F1 test replacement",
-      "link": "https://racingnews365.com/cadillac-name-formula-e-driver-as-colton-herta-f1-test-replacement",
-      "source": "RacingNews365",
-      "pubDate": "2026-12-02T13:10:00+00:00",
-      "summary": "A familiar face to the F1 paddock will return next week in the Abu Dhabi post-season test!",
-      "imageUrl": null
-    },
-    {
-      "title": "Antonelli and Verstappen open to future conquest of Nurburgring 24 Hours together",
-      "link": "https://www.autosport.com/f1/news/antonelli-and-verstappen-open-to-future-nurburgring-conquest/10879877/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
-      "source": "Autosport",
-      "pubDate": "2026-12-02T13:02:01+00:00",
-      "summary": "Mercedes Formula 1 team boss Toto Wolff has given his blessing to Kimi Antonelli teaming up with Max Verstappen at next year's Nurburgring 24 Hours.<br>Antonelli revealed he and Verstappen had been discussing plans to contest the endurance classic together, with the four-time world champion making his debut in May aboard a Mercedes GT3.<br>The 2026 F1 champion also has some sportscar experience ...<a class='more' href='https://www.autosport.com/f1/news/antonelli-and-verstappen-open-to-future-nurburgring-conquest/10879877/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk'>Keep reading</a>",
-      "imageUrl": "https://cdn-1.motorsport.com/images/amp/YvKBwP76/s6/andrea-kimi-antonelli-mercedes-2.jpg"
-    },
-    {
-      "title": "George Russell versus Lewis Hamilton versus Lando Norris - Does it really matter?",
-      "link": "https://racingnews365.com/george-russell-versus-lewis-hamilton-versus-lando-norris-does-it-really-matter",
-      "source": "RacingNews365",
-      "pubDate": "2026-12-02T13:00:00+00:00",
-      "summary": "Third in the drivers' championship remains up for grabs in the season finale.",
-      "imageUrl": null
-    },
-    {
-      "title": "Will Kimi Antonelli and Max Verstappen form an F1 dream team on the Nordschleife? \"Why not\"",
-      "link": "https://www.motorsport.com/f1/news/will-kimi-antonelli-and-max-verstappen-form-an-f1-dream-team-on-the-nordschleife-why-not/10879798/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "source": "Motorsport.com",
-      "pubDate": "2026-12-02T12:57:23+00:00",
-      "summary": "Mercedes Formula 1 team boss Toto Wolff has given his blessing to Kimi Antonelli teaming up with Max Verstappen at next year's Nurburgring 24 Hours.<br>Antonelli revealed he and Verstappen, with whom he entertains cordial relations, had been discussing plans to contest the endurance classic together, with Verstappen making his debut in the 2026 edition aboard a Mercedes GT3 car.<br>Antonelli also ...<a class='more' href='https://www.motorsport.com/f1/news/will-kimi-antonelli-and-max-verstappen-form-an-f1-dream-team-on-the-nordschleife-why-not/10879798/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www'>Keep reading</a>",
-      "imageUrl": "https://cdn-1.motorsport.com/images/amp/0qgKk9yY/s6/andrea-kimi-antonelli-mercedes.jpg"
-    },
-    {
-      "title": "Fernando Alonso names Adrian Newey trick he's 'never seen in my life'",
-      "link": "https://racingnews365.com/fernando-alonso-names-adrian-newey-trick-hes-never-seen-in-my-life",
-      "source": "RacingNews365",
-      "pubDate": "2026-12-02T12:20:00+00:00",
-      "summary": "There is not much Fernando Alonso hasn't seen in F1 - but one Adrian Newey trick might just be it.",
-      "imageUrl": null
-    },
-    {
-      "title": "Ford signs another motorsport legend in pursuit of first Dakar title",
-      "link": "https://racingnews365.com/ford-signs-another-motorsport-legend-in-pursuit-of-first-dakar-title",
-      "source": "RacingNews365",
-      "pubDate": "2026-12-02T12:00:00+00:00",
-      "summary": "Ford has signed a rally legend for 2027!",
-      "imageUrl": null
-    },
-    {
-      "title": "2026 F1 Abu Dhabi Grand Prix - Yas Marina Weather Forecast",
-      "link": "https://racingnews365.com/2026-f1-abu-dhabi-grand-prix-yas-marina-weather-forecast",
-      "source": "RacingNews365",
-      "pubDate": "2026-12-02T11:20:00+00:00",
-      "summary": "Check out the full weather forecast for the 2026 F1 Abu Dhabi Grand Prix - the final round of the season.",
-      "imageUrl": null
-    },
-    {
-      "title": "Fernando Alonso to miss opening day of Abu Dhabi Grand Prix weekend",
-      "link": "https://racingnews365.com/fernando-alonso-to-miss-opening-day-of-abu-dhabi-grand-prix-weekend",
-      "source": "RacingNews365",
-      "pubDate": "2026-12-02T11:08:00+00:00",
-      "summary": "Fernando Alonso will be a late arrival to the final round of the 2026 F1 season - the Abu Dhabi Grand Prix.",
-      "imageUrl": null
-    },
-    {
-      "title": "The one thing Max Verstappen and Red Bull want to understand about Mercedes' dominance",
-      "link": "https://www.motorsport.com/f1/news/the-one-thing-max-verstappen-and-red-bull-want-to-understand-about-mercedes-dominance/10879817/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "source": "Motorsport.com",
-      "pubDate": "2026-12-02T10:49:59+00:00",
-      "summary": "After four victories in the past six rounds, the Red Bull Formula 1 team had something of a reality check at the Qatar Grand Prix.<br>Max Verstappen acknowledged as much during his Dutch media session in the paddock, but said that in a sense it was actually a good thing for Red Bull.<br>According to him, it could be positive heading into 2027 because everyone within the team now realises that Red ...<a class='more' href='https://www.motorsport.com/f1/news/the-one-thing-max-verstappen-and-red-bull-want-to-understand-about-mercedes-dominance/10879817/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www'>Keep reading</a>",
-      "imageUrl": "https://cdn-1.motorsport.com/images/amp/6b8ZeJL2/s6/andrea-kimi-antonelli-mercedes.jpg"
-    },
-    {
-      "title": "Future Audi F1 star handed latest opportunity as development intensifies",
-      "link": "https://racingnews365.com/future-audi-f1-star-handed-latest-opportunity-as-development-intensifies",
-      "source": "RacingNews365",
-      "pubDate": "2026-12-02T10:30:00+00:00",
-      "summary": "Audi's rising star is set for another chance in an F1 seat before the end of the year.",
-      "imageUrl": null
-    },
-    {
-      "title": "Haas confirms F1 post-season test lineup as key absence revealed",
-      "link": "https://racingnews365.com/haas-confirms-f1-post-season-test-lineup-as-key-absence-revealed",
-      "source": "RacingNews365",
-      "pubDate": "2026-12-02T10:12:00+00:00",
-      "summary": "The first lineup for the post-season test has been confirmed.",
-      "imageUrl": null
-    },
-    {
-      "title": "The RACER Mailbag, December 2",
-      "link": "https://racer.com/2026/12/01/the-racer-mailbag-december-2",
-      "source": "RACER",
-      "pubDate": "2026-12-02T10:00:00+00:00",
-      "summary": "Welcome to the RACER Mailbag. Questions for any of RACER’s writers can be sent to mailbag@racer.com. We love hearing your comments and opinions, but letters that include a question are more likely to be published. Questions received after 12pm ET each Monday will be saved for the following week.Q: I...",
-      "imageUrl": "https://cdn-cs-images.racer.com/v3/assets/blte77f57883ea46be1/blt1cf241b64c513907/68115b6fc39b0fe676cbf81b/mailbag.jpg?environment=live"
-    },
-    {
-      "title": "Kimi Antonelli 'nice guy' approach openly questioned in blunt assessment",
-      "link": "https://racingnews365.com/kimi-antonelli-nice-guy-approach-openly-questioned-in-blunt-assessment",
-      "source": "RacingNews365",
-      "pubDate": "2026-12-02T09:40:00+00:00",
-      "summary": "Former F1 driver Christian Danner has shared his doubt over how much of a \"nice guy\" Kimi Antonelli actually is, given his experience of the championship from the Bernie Ecclestone era.",
-      "imageUrl": null
-    },
-    {
-      "title": "Red Bull point to crucial Mercedes evaluation as F1 title hopes raised",
-      "link": "https://racingnews365.com/red-bull-point-to-crucial-mercedes-evaluation-as-f1-title-hopes-raised",
-      "source": "RacingNews365",
-      "pubDate": "2026-12-02T08:50:00+00:00",
-      "summary": "Red Bull was enjoying a very competitive end to the season before Mercedes' dominant weekend in Qatar.",
-      "imageUrl": null
-    },
-    {
-      "title": "Nico Rosberg reveals how Toto Wolff, Niki Lauda reacted to his shock F1 exit",
-      "link": "https://www.motorsport.com/f1/news/nico-rosberg-reveals-how-toto-wolff-niki-lauda-reacted-to-his-shock-f1-exit/10879571/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "source": "Motorsport.com",
-      "pubDate": "2026-12-02T08:05:41+00:00",
-      "summary": "It has been a decade since Nico Rosberg retired from Formula 1 five days after clinching the world title, and the 2016 champion says he regrets nothing.<br>Rosberg had to dig deeper than ever in every area to surpass Mercedes team-mate Lewis Hamilton that year, outscoring him by five points after a fascinating season finale in Abu Dhabi.<br>Read Also:<br><br><br>Formula 1How Nico Rosberg beat ...<a class='more' href='https://www.motorsport.com/f1/news/nico-rosberg-reveals-how-toto-wolff-niki-lauda-reacted-to-his-shock-f1-exit/10879571/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www'>Keep reading</a>",
-      "imageUrl": "https://cdn-1.motorsport.com/images/amp/2wlKJOKY/s6/nico-rosberg-mercedes.jpg"
-    },
-    {
-      "title": "Charles Leclerc issues Ferrari demand as clear F1 target set",
-      "link": "https://racingnews365.com/charles-leclerc-issues-ferrari-demand-as-clear-f1-target-set",
-      "source": "RacingNews365",
-      "pubDate": "2026-12-02T08:00:00+00:00",
-      "summary": "Ferrari has consolidated second place in the constructors' championship but has its sights set on better things going forward.",
-      "imageUrl": null
-    },
-    {
-      "title": "Red Bull reveal 'fire behind every door' in fierce warning to F1 rivals",
-      "link": "https://racingnews365.com/red-bull-reveal-fire-behind-every-door-in-fierce-warning-to-f1-rivals",
-      "source": "RacingNews365",
-      "pubDate": "2026-12-02T07:10:00+00:00",
-      "summary": "Laurent Mekies wants Red Bull to continue with the approach that instigated its remarkable comeback in F1 across the 2026 season.",
-      "imageUrl": null
-    },
-    {
-      "title": "Juan Pablo Montoya scolds Leclerc over Hamilton approach: 'Why do you poke the bear?'",
-      "link": "https://racingnews365.com/juan-pablo-montoya-scolds-leclerc-over-hamilton-approach-why-do-you-poke-the-bear",
-      "source": "RacingNews365",
-      "pubDate": "2026-12-02T06:45:00+00:00",
-      "summary": "Tension has been brewing between the two Ferrari drivers of late.",
-      "imageUrl": null
-    },
-    {
-      "title": "Alex Albon 'signs lifetime contract' that earns acclaim from multiple F1 drivers",
-      "link": "https://racingnews365.com/alex-albon-ties-the-knot-with-longtime-partner",
-      "source": "RacingNews365",
-      "pubDate": "2026-12-02T06:20:00+00:00",
-      "summary": "Alex Albon has tied the knot with his long-term partner.",
-      "imageUrl": null
-    },
-    {
-      "title": "Toto Wolff sets record straight on Mercedes team orders with defiant stance",
-      "link": "https://racingnews365.com/toto-wolff-sets-record-straight-on-mercedes-team-orders-with-defiant-stance",
-      "source": "RacingNews365",
-      "pubDate": "2026-12-02T05:55:00+00:00",
-      "summary": "Toto Wolff has addressed the team orders situation at Mercedes after Kimi Antonelli suggested relinquishing victory to George Russell at the Qatar Grand Prix.",
-      "imageUrl": null
-    },
-    {
-      "title": "Max Verstappen set to make 24 Hours of Daytona debut - report",
-      "link": "https://racingnews365.com/max-verstappen-to-make-his-debut-at-the-24-hours-of-daytona",
-      "source": "RacingNews365",
-      "pubDate": "2026-12-02T05:30:00+00:00",
-      "summary": "Max Verstappen is set to be on the starting grid at the end of January for the famous 24 Hours of Daytona.",
-      "imageUrl": null
-    },
-    {
-      "title": "How Kimi Antonelli can match Lewis Hamilton Mercedes F1 record in Abu Dhabi",
-      "link": "https://www.motorsport.com/f1/news/kimi-antonelli-can-match-lewis-hamiltons-mercedes-record-in-abu-dhabi/10879645/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "source": "Motorsport.com",
-      "pubDate": "2026-12-01T23:34:16+00:00",
-      "summary": "Kimi Antonelli already owns Formula 1’s youngest world championship crown and the constructors’ title trophy alongside Mercedes. On Sunday, 6 December, at Yas Marina Circuit, he has one final shot to tie the defining single-season benchmark of the Silver Arrows’ modern dynasty.<br>By crushing the 2026 Qatar Grand Prix by 31.476 seconds over damaged team-mate George Russell, the 20-year-old ...<a class='more' href='https://www.motorsport.com/f1/news/kimi-antonelli-can-match-lewis-hamiltons-mercedes-record-in-abu-dhabi/10879645/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www'>Keep reading</a>",
-      "imageUrl": "https://cdn-1.motorsport.com/images/amp/YBVjgN7Y/s6/andrea-kimi-antonelli-mercedes-a10879645-b705-2.jpg"
-    },
-    {
-      "title": "McLaren apologises to Lando Norris for Qatar start issue: “Should never happen twice”",
-      "link": "https://www.motorsport.com/f1/news/mclaren-apologises-to-lando-norris-for-qatar-start-issue-should-never-happen-twice/10879394/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "source": "Motorsport.com",
-      "pubDate": "2026-12-01T23:24:11+00:00",
-      "summary": "McLaren left the Losail International Circuit celebrating a crucial nine-point swing in the constructors’ championship, yet team principal Andrea Stella made clear Sunday night’s haul could - and should - have been bigger.<br>Lining up third as the lead challenger behind Mercedes’ dominant front row, 2025 world champion Lando Norris saw his podium bid unravel the instant the lights went out ...<a class='more' href='https://www.motorsport.com/f1/news/mclaren-apologises-to-lando-norris-for-qatar-start-issue-should-never-happen-twice/10879394/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www'>Keep reading</a>",
-      "imageUrl": "https://cdn-1.motorsport.com/images/amp/6VyKNAvY/s6/lando-norris-mclaren-a10879394-b706-2.jpg"
-    },
-    {
-      "title": "Max Verstappen makes Red Bull demand as Mercedes confirm temporary F1 driver switch - RacingNews365 Review",
-      "link": "https://racingnews365.com/max-verstappen-makes-red-bull-demand-as-mercedes-confirm-temporary-f1-driver-switch-racingnews365-review",
-      "source": "RacingNews365",
-      "pubDate": "2026-12-01T21:00:00+00:00",
-      "summary": "Check out all the biggest stories of the day with the latest edition of the RacingNews365 Review!",
-      "imageUrl": null
-    },
-    {
-      "title": "Wolff wants responsible Cadillac owners, accuses TWG of ‘flipping the entry’",
-      "link": "https://racer.com/2026/12/01/wolff-wants-responsible-cadillac-owners-accuses-twg-of-flipping-the-entry-",
-      "source": "RACER",
-      "pubDate": "2026-12-01T19:00:40+00:00",
-      "summary": "Mercedes team principal Toto Wolff says he wants General Motors to take over TWG Motorsports’ shareholding in Cadillac as he accuses the current owners of “flipping the entry.”",
-      "imageUrl": "https://cdn-cs-images.racer.com/v3/assets/blte77f57883ea46be1/bltef2fe8372eb3dde0/6b0f1caa80e541bb3d47c68a/GettyImages-2307400741.jpg?environment=live"
-    },
-    {
-      "title": "Cadillac reveal Valtteri Bottas investigation after 'right decision' to continue together",
-      "link": "https://racingnews365.com/cadillac-reveal-valtteri-bottas-investigation-after-right-decision-to-continue-together",
-      "source": "RacingNews365",
-      "pubDate": "2026-12-01T19:00:00+00:00",
-      "summary": "Cadillac CEO Dan Towriss has further explained why the team chose to continue with Valtteri Bottas and what it must do now.",
-      "imageUrl": null
-    },
-    {
-      "title": "Liam Lawson points to 'very painful' experience as major regret highlighted",
-      "link": "https://racingnews365.com/liam-lawson-points-to-very-painful-experience-as-major-regret-highlighted",
-      "source": "RacingNews365",
-      "pubDate": "2026-12-01T18:10:00+00:00",
-      "summary": "Liam Lawson bagged another point-scoring finish in Qatar last weekend but was left frustrated by his inability to move forward.",
-      "imageUrl": null
-    },
-    {
-      "title": "Alex Albon marries long-term partner Lily Muni He: \"Lifetime contract signed\"",
-      "link": "https://www.motorsport.com/f1/news/alex-albon-marries-long-term-partner-lily-muni-he-lifetime-contract-signed/10879761/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "source": "Motorsport.com",
-      "pubDate": "2026-12-01T18:08:27+00:00",
-      "summary": "Williams Formula 1 driver Alex Albon has married his long-term partner, professional golfer Lily Muni He.<br>The Thai-British driver and Muni He posted a joint Instagram carousel on Tuesday with the caption \"Lifetime contract signed\". The photos hint that the couple tied the knot in an intimate ceremony before taking photos in a classic champagne Porsche 911.<br>At the time of writing, the post ...<a class='more' href='https://www.motorsport.com/f1/news/alex-albon-marries-long-term-partner-lily-muni-he-lifetime-contract-signed/10879761/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www'>Keep reading</a>",
-      "imageUrl": "https://cdn-1.motorsport.com/images/amp/Yv87bRx0/s6/alex-albon-williams-and-lily-m-a10879761-b708-2.jpg"
-    },
-    {
-      "title": "Report: Max Verstappen to compete in Rolex 24 at Daytona",
-      "link": "https://www.motorsport.com/imsa/news/report-max-verstappen-to-compete-in-rolex-24-at-daytona/10879741/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "source": "Motorsport.com",
-      "pubDate": "2026-12-01T17:33:57+00:00",
-      "summary": "UPDATE: It's official -- Verstappen will compete in the Rolex 24 at Daytona alongside Jules Gounon and Daniel Juncadella. The Mercedes-AMG GT3 will be a Verstappen Racing GTD Pro entry operated by Lone Star Racing.<br>Read Also:<br><br><br>IMSAOfficial: Max Verstappen to race in Daytona 24 Hours with surprise Mercedes team<br><br><br><br><br>Max Verstappen is set to make his Rolex 24 Hours at ...<a class='more' href='https://www.motorsport.com/imsa/news/report-max-verstappen-to-compete-in-rolex-24-at-daytona/10879741/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www'>Keep reading</a>",
-      "imageUrl": "https://cdn-1.motorsport.com/images/amp/YMXbr132/s6/max-verstappen-red-bull-racing-2.jpg"
     }
   ]
 }
