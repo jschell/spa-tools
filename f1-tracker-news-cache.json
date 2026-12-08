@@ -1,9 +1,41 @@
 {
-  "updatedAt": "2026-12-07T22:56:24.119982+00:00",
+  "updatedAt": "2026-12-08T08:15:20.795771+00:00",
   "failedSources": [
     "Formula 1"
   ],
   "items": [
+    {
+      "title": "Could McLaren have resisted the 'Max factor'? - F1 Q&A",
+      "link": "https://www.bbc.co.uk/sport/formula1/articles/c63dglvg12e5o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport",
+      "pubDate": "2026-12-08T07:37:54+00:00",
+      "summary": "BBC F1 correspondent Andrew Benson answers your latest questions after the season-closing Abu Dhabi Grand Prix.",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5bb2/live/fb99d790-f1a4-11f1-b840-d5fc1d3f36fd.jpg"
+    },
+    {
+      "title": "Lewis Hamilton makes 'next step' vow after 'living with' Ferrari shortcoming",
+      "link": "https://racingnews365.com/lewis-hamilton-makes-next-step-vow-after-living-with-ferrari-shortcoming",
+      "source": "RacingNews365",
+      "pubDate": "2026-12-08T07:20:00+00:00",
+      "summary": "Lewis Hamilton shared his belief in Ferrari — and himself — to make improvements over the F1 off-season as they gear up for championship tilts next year.",
+      "imageUrl": null
+    },
+    {
+      "title": "Max Verstappen surprises Gianpiero Lambiase with heartfelt farewell gift",
+      "link": "https://racingnews365.com/max-verstappen-surprises-gianpiero-lambiase-with-heartfelt-farewell-gift",
+      "source": "RacingNews365",
+      "pubDate": "2026-12-08T06:25:00+00:00",
+      "summary": "Max Verstappen and Gianpiero Lambiase signed off their partnership at Red Bull with victory at the Abu Dhabi Grand Prix, and the Dutchman had a fitting present for his outgoing race engineer to mark the occasion.",
+      "imageUrl": null
+    },
+    {
+      "title": "F1 post-season testing begins days after Abu Dhabi 2026 finale",
+      "link": "https://racingnews365.com/f1-post-season-testing-begins-days-after-abu-dhabi-2026-finale",
+      "source": "RacingNews365",
+      "pubDate": "2026-12-08T05:30:00+00:00",
+      "summary": "The dust has still not settled on the 2026 season, but F1 teams are back in the swing of things with testing from Yas Marina.",
+      "imageUrl": null
+    },
     {
       "title": "McLaren voice 'strong disagreement' as Aston Martin lose former team boss - RacingNews365 Review",
       "link": "https://racingnews365.com/mclaren-voice-strong-disagreement-as-aston-martin-lose-former-team-boss---racingnews365-review",
@@ -931,38 +963,6 @@
       "pubDate": "2026-12-06T10:28:50+00:00",
       "summary": "In Abu Dhabi this weekend the only Formula 1 championship battles left are for the minor placings, and the winner of the drivers' and constructors' trophies is well into planning its next campaign.<br>But this makes Mercedes' form all the more intriguing, as it sacrificed performance running for testing earlier in the weekend and both its drivers were beaten to pole by Red Bull's Isack Hadjar ...<a class='more' href='https://www.motorsport.com/f1/news/how-mercedes-abu-dhabi-puzzle-could-affect-its-2027-f1-season/10880896/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www'>Keep reading</a>",
       "imageUrl": "https://cdn-1.motorsport.com/images/amp/0JXRyvpY/s6/george-russell-mercedes-2.jpg"
-    },
-    {
-      "title": "Abu Dhabi GP lands 10-year contract extension with F1 until 2040",
-      "link": "https://www.autosport.com/f1/news/abu-dhabi-gp-lands-10-year-contract-extension-with-f1-until-2040/10880913/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
-      "source": "Autosport",
-      "pubDate": "2026-12-06T10:17:37+00:00",
-      "summary": "Formula 1 chiefs and promoters of the Abu Dhabi Grand Prix have agreed a 10-year contract extension that will see the Yas Marina Circuit host the series' season finale until 2040.<br>Abu Dhabi first joined the calendar in 2009 as the series' second race in the Middle East, hosting the season finale every year since 2014 with a twilight race around Yas Island.<br>With its last contract dating back ...<a class='more' href='https://www.autosport.com/f1/news/abu-dhabi-gp-lands-10-year-contract-extension-with-f1-until-2040/10880913/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk'>Keep reading</a>",
-      "imageUrl": "https://cdn-1.motorsport.com/images/amp/25dL5rQ0/s6/charles-leclerc-ferrari-2.jpg"
-    },
-    {
-      "title": "Abu Dhabi agrees bumper new long-term F1 season-finale contract",
-      "link": "https://racingnews365.com/abu-dhabi-agrees-bumper-new-long-term-f1-season-finale-contract",
-      "source": "RacingNews365",
-      "pubDate": "2026-12-06T10:03:00+00:00",
-      "summary": "F1 and race organisers have confirmed a big contract extension to the Abu Dhabi Grand Prix.",
-      "imageUrl": null
-    },
-    {
-      "title": "McLaren join forces with Mercedes in slating Cadillac sale speculation",
-      "link": "https://racingnews365.com/brown-on-cadillac",
-      "source": "RacingNews365",
-      "pubDate": "2026-12-06T10:00:00+00:00",
-      "summary": "McLaren CEO Zak Brown has shown solidarity with Mercedes counterpart Toto Wolff.",
-      "imageUrl": null
-    },
-    {
-      "title": "Alex Dunne crowned F2 champion as disaster strikes Red Bull rival",
-      "link": "https://racingnews365.com/alex-dunne-crowned-f2-champion-as-disaster-strikes-red-bull-rival",
-      "source": "RacingNews365",
-      "pubDate": "2026-12-06T09:30:00+00:00",
-      "summary": "Alex Dunne is the new FIA Formula 2 champion after Nikola Tsolov was eliminated on the first lap.",
-      "imageUrl": null
     }
   ]
 }
