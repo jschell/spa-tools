@@ -1,19 +1,307 @@
 {
-  "updatedAt": "2026-12-10T08:19:05.471965+00:00",
+  "updatedAt": "2026-12-11T02:01:55.405080+00:00",
   "failedSources": [
     "Formula 1"
   ],
   "items": [
     {
-      "title": "First look: A fairy-tale comedy about a troll, a ghost and a witch",
-      "link": "https://www.bbc.co.uk/iplayer/episodes/m0033nbk/watch/p0prz4yh?at_mid=Mnkk9JFNu4&at_campaign=BBC_Trailer_The_Baddies&at_medium=display_ad&at_campaign_type=owned&at_nation=NET&at_audience_id=SS&at_product=iplayer&at_brand=m0033nbk&at_ptr_name=bbc&at_ptr_type=media&at_format=image&at_objective=consumption&at_link_title=BBC_Trailer_The_Baddies&at_bbc_team=BBC",
-      "source": "BBC Sport",
-      "pubDate": "2026-12-25T15:36:25+00:00",
-      "summary": "Unwrap the adaptation of Julia Donaldson and Axel Scheffler's story on Christmas Day",
-      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/506c/live/e4fce9c0-f341-11f1-99a1-253766e7ad8b.jpg"
+      "title": "Sergio Perez reveals retirement plan as Aston Martin announce new boss - RacingNews365 Review",
+      "link": "https://racingnews365.com/sergio-perez-reveals-retirement-plan-as-aston-martin-announce-new-boss-racingnews365-review",
+      "source": "RacingNews365",
+      "pubDate": "2026-12-10T21:00:00+00:00",
+      "summary": "Catch up with all the latest F1 news, including a breaking announcement!",
+      "imageUrl": null
     },
     {
-      "title": "Max Verstappen faces former F1 driver as 24 Hours of Daytona entry list revealed",
+      "title": "Gianpiero Lambiase on what he will miss most about “relentless” Max Verstappen",
+      "link": "https://www.motorsport.com/f1/news/gianpiero-lambiase-opens-up-on-what-he-will-miss-most-about-relentless-max-verstappen/10881491/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "source": "Motorsport.com",
+      "pubDate": "2026-12-10T19:00:02+00:00",
+      "summary": "Eleven seasons, four consecutive drivers’ championships, and 75 grand prix victories together came to a close under the Yas Marina floodlights - and Gianpiero Lambiase knows exactly what will leave the biggest void when he steps off Max Verstappen’s radio.<br>Hours after Verstappen charged from fourth on the grid to claim his 76th career win at Sunday’s 2026 Abu Dhabi Grand Prix - mirroring ...<a class='more' href='https://www.motorsport.com/f1/news/gianpiero-lambiase-opens-up-on-what-he-will-miss-most-about-relentless-max-verstappen/10881491/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www'>Keep reading</a>",
+      "imageUrl": "https://cdn-1.motorsport.com/images/amp/YMXbjXm2/s6/max-verstappen-red-bull-racing-a10881491-b707-2.jpg"
+    },
+    {
+      "title": "Did Oscar Piastri redeem his F1 season after late podium flourish?",
+      "link": "https://racingnews365.com/did-oscar-piastri-redeem-his-f1-season-after-late-podium-flourish",
+      "source": "RacingNews365",
+      "pubDate": "2026-12-10T19:00:00+00:00",
+      "summary": "Green shoots of recovery or much ado about nothing after a tough season ended on a bright note for Oscar Piastri?",
+      "imageUrl": null
+    },
+    {
+      "title": "Liam Lawson hits back at 'dragged out' F1 contract: 'Waiting for me to fail'",
+      "link": "https://racingnews365.com/liam-lawson-hits-back-at-dragged-out-f1-contract-waiting-for-me-to-fail",
+      "source": "RacingNews365",
+      "pubDate": "2026-12-10T18:15:00+00:00",
+      "summary": "Liam Lawson has shared how he feels about the protracted process of securing his F1 future with Racing Bulls for the 2027 season, after the New Zealander was made to wait for his new deal.",
+      "imageUrl": null
+    },
+    {
+      "title": "F1’s return to V8s in 2030, NASCAR and IndyCar global expansion officially ratified by WMSC",
+      "link": "https://racer.com/2026/12/10/f1-s-return-to-v8s-in-2030-nascar-and-indycar-expansion-officially-ratified-by-wmsc",
+      "source": "RACER",
+      "pubDate": "2026-12-10T17:32:00+00:00",
+      "summary": "The FIA World Motor Sport Council has officially confirmed the return to V8 power units in Formula 1 in 2030, as well as approving global expansion for NASCAR and IndyCar.Following the announcement that an agreement had been reached between all stakeholders last month, the final WMSC meeting of the year...",
+      "imageUrl": "https://cdn-cs-images.racer.com/v3/assets/blte77f57883ea46be1/bltb09b4bfb19e6c807/6b1b44963cb596910b81430c/GettyImages-2308218151.jpg?environment=live"
+    },
+    {
+      "title": "Must see: Onboard with Max Verstappen for his first laps at Daytona",
+      "link": "https://racingnews365.com/must-see-onboard-with-max-verstappen-for-his-first-laps-at-daytona",
+      "source": "RacingNews365",
+      "pubDate": "2026-12-10T17:30:00+00:00",
+      "summary": "Max Verstappen completes his first laps at Daytona International Speedway for Verstappen Racing! Watch the four-time Formula 1 world champion take to the iconic American circuit in the Mercedes-AMG GT3 as he prepares for his debut in the 2027 Rolex 24 at Daytona. With some onboard footage as well!\n\nThe Red Bull Racing F1 driver will compete alongside Jules Gounon and Dani Juncadella as Verstappen Racing takes on one of the biggest endurance races on the IMSA calendar.",
+      "imageUrl": null
+    },
+    {
+      "title": "Is Wheatley the missing piece Aston Martin needs?",
+      "link": "https://racer.com/2026/12/10/is-wheatley-the-missing-piece-aston-martin-needs-",
+      "source": "RACER",
+      "pubDate": "2026-12-10T17:05:27+00:00",
+      "summary": "Aston Martin executive chairman Lawrence Stroll says the team finally has the right leadership structure.",
+      "imageUrl": "https://cdn-cs-images.racer.com/v3/assets/blte77f57883ea46be1/blt852f67c3320042ad/6b1add35242847eea12c130b/GettyImages-2308372299.jpg?environment=live"
+    },
+    {
+      "title": "Wheatley to become Aston Martin team principal",
+      "link": "https://www.bbc.co.uk/sport/formula1/articles/c6vg27eeq3vko?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport",
+      "pubDate": "2026-12-10T17:02:49+00:00",
+      "summary": "Aston Martin appoint former Audi team principal Jonathan Wheatley to lead their Formula 1 operations.",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b300/live/6022d100-f4d2-11f1-9160-45f9eb3457b6.jpg"
+    },
+    {
+      "title": "Aston Martin discover 'final piece of the jigsaw' with former Red Bull reunion",
+      "link": "https://racingnews365.com/aston-martin-discover-final-piece-of-the-jigsaw-with-former-red-bull-reunion",
+      "source": "RacingNews365",
+      "pubDate": "2026-12-10T17:00:00+00:00",
+      "summary": "Jonathan Wheatley and Adrian Newey worked with one another for almost 20 years at Red Bull.",
+      "imageUrl": null
+    },
+    {
+      "title": "Max Verstappen backed as 2027 F1 title favourite if Red Bull gives him \"half a chance\"",
+      "link": "https://www.motorsport.com/f1/news/jolyon-palmer-backs-max-verstappen-as-2027-f1-title-favourite-if-red-bull-gives-him-half-a-chance/10881519/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "source": "Motorsport.com",
+      "pubDate": "2026-12-10T16:35:50+00:00",
+      "summary": "Kimi Antonelli leaves 2026 with Formula 1’s drivers’ championship trophy and a 101-point winning margin, yet some are already looking at the runner-up as the man to beat next year.<br>Speaking on Formula 1’s F1 Nation podcast after Max Verstappen stormed from fourth on the grid to win Sunday’s Abu Dhabi Grand Prix, former F1 driver Jolyon Palmer made a blunt prediction for 2027.<br>\"Max ...<a class='more' href='https://www.motorsport.com/f1/news/jolyon-palmer-backs-max-verstappen-as-2027-f1-title-favourite-if-red-bull-gives-him-half-a-chance/10881519/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www'>Keep reading</a>",
+      "imageUrl": "https://cdn-1.motorsport.com/images/amp/63QaRX82/s6/max-verstappen-red-bull-racing-a10881519-b707-2.jpg"
+    },
+    {
+      "title": "Aston Martin confirms Wheatley as new F1 team principal",
+      "link": "https://www.autosport.com/f1/news/aston-martin-f1-confirms-wheatley-as-new-team-principal/10882051/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
+      "source": "Autosport",
+      "pubDate": "2026-12-10T16:31:49+00:00",
+      "summary": "It had been on the cards for a long time in the Formula 1 paddock, but was officially confirmed on Thursday: Jonathan Wheatley is Aston Martin’s new team principal.<br>Autosport revealed back in March that Adrian Newey was to step down from his role as Aston’s team boss in order to focus on technical matters, with Wheatley set to replace him. Wheatley’s Audi exit was announced the next ...<a class='more' href='https://www.autosport.com/f1/news/aston-martin-f1-confirms-wheatley-as-new-team-principal/10882051/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk'>Keep reading</a>",
+      "imageUrl": "https://cdn-1.motorsport.com/images/amp/6grQ4pbY/s6/jonathan-wheatley-3.jpg"
+    },
+    {
+      "title": "Breaking: Aston Martin make major team principal change in latest F1 reshuffle",
+      "link": "https://racingnews365.com/breaking-aston-martin-make-major-team-principal-change-in-latest-f1-reshuffle",
+      "source": "RacingNews365",
+      "pubDate": "2026-12-10T16:30:00+00:00",
+      "summary": "After nine months on the sidelines, Jonathan Wheatley is back in Formula 1.",
+      "imageUrl": null
+    },
+    {
+      "title": "Official: Aston Martin announces Jonathan Wheatley as new F1 team principal",
+      "link": "https://www.motorsport.com/f1/news/official-aston-martin-announces-jonathan-wheatley-as-new-f1-team-principal/10882045/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "source": "Motorsport.com",
+      "pubDate": "2026-12-10T16:29:09+00:00",
+      "summary": "It had been on the cards for a long time in the Formula 1 paddock, but was officially confirmed on Thursday: Jonathan Wheatley is Aston Martin’s new team principal.<br>Motorsport.com revealed back in March that Adrian Newey was to step down from his role as Aston’s team boss in order to focus on technical matters, with Wheatley set to replace him. Wheatley’s Audi exit was announced the next ...<a class='more' href='https://www.motorsport.com/f1/news/official-aston-martin-announces-jonathan-wheatley-as-new-f1-team-principal/10882045/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www'>Keep reading</a>",
+      "imageUrl": "https://cdn-1.motorsport.com/images/amp/6grQ4pbY/s6/jonathan-wheatley-2.jpg"
+    },
+    {
+      "title": "McLaren to use new footage in £7.7m appeal",
+      "link": "https://www.bbc.co.uk/sport/formula1/articles/c68082p21rzdo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport",
+      "pubDate": "2026-12-10T15:45:56+00:00",
+      "summary": "BBC Sport gives an inside look into the evidence McLaren will use in their appeal against Lando Norris' five-second deduction.",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b221/live/1556e860-f4ae-11f1-99bd-dd77511731ba.jpg"
+    },
+    {
+      "title": "Gianpiero Lambiase reveals apology to Max Verstappen before 'magic' fight back",
+      "link": "https://racingnews365.com/gianpiero-lambiase-reveals-apology-to-max-verstappen-before-magic-fight-back",
+      "source": "RacingNews365",
+      "pubDate": "2026-12-10T15:35:00+00:00",
+      "summary": "Gianpiero Lambiase said sorry to Max Verstappen before their final race together, only for the Red Bull driver to sign off their partnership with one last victory.",
+      "imageUrl": null
+    },
+    {
+      "title": "Aston Martin appoints Wheatley as team principal",
+      "link": "https://racer.com/2026/12/10/aston-martin-appoints-wheatley-as-team-principal",
+      "source": "RACER",
+      "pubDate": "2026-12-10T15:30:46+00:00",
+      "summary": "The former Red Bull man joins after a stint as team principal of Audi's Formula 1 team.",
+      "imageUrl": "https://cdn-cs-images.racer.com/v3/assets/blte77f57883ea46be1/bltd759b02d3e20ebf2/6b1ad5198f499e7bd7f75ec9/1a139652-e186-100a-1c36-333fcd2f7e66.jpg?environment=live"
+    },
+    {
+      "title": "Alpine in talks to continue partnership with F2 champion Alex Dunne",
+      "link": "https://racingnews365.com/alpine-in-talks-to-continue-partnership-with-f2-champion-alex-dunne",
+      "source": "RacingNews365",
+      "pubDate": "2026-12-10T14:40:00+00:00",
+      "summary": "The door has seemingly been opened a little for Alex Dunne and what might lie ahead with Alpine.",
+      "imageUrl": null
+    },
+    {
+      "title": "Max Verstappen team radio radio reveals retirement threat ahead of Abu Dhabi GP victory",
+      "link": "https://www.motorsport.com/f1/news/max-verstappens-abu-dhabi-radio-i-might-have-to-retire-the-car/10881906/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "source": "Motorsport.com",
+      "pubDate": "2026-12-10T14:30:02+00:00",
+      "summary": "Max Verstappen’s penultimate-lap triumph at Yas Marina looked effortless from the outside, yet team radio from the Abu Dhabi Grand Prix reveals just how close his final race with Gianpiero Lambiase came to ending in the garage.<br>Trouble surfaced early. Starting fourth before climbing to second on the first lap, Verstappen reported severe front-right wear by Lap 10 - calling it \"awful balance ...<a class='more' href='https://www.motorsport.com/f1/news/max-verstappens-abu-dhabi-radio-i-might-have-to-retire-the-car/10881906/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www'>Keep reading</a>",
+      "imageUrl": "https://cdn-1.motorsport.com/images/amp/63QaR182/s6/max-verstappen-red-bull-racing-a10881906-b707-2.jpg"
+    },
+    {
+      "title": "Mercedes bolster crucial inner circle of F1 champion Kimi Antonelli",
+      "link": "https://racingnews365.com/mercedes-bolster-crucial-inner-circle-of-f1-champion-kimi-antonelli",
+      "source": "RacingNews365",
+      "pubDate": "2026-12-10T13:50:00+00:00",
+      "summary": "The role of a key figure for Kimi Antonelli has now been formalised by Mercedes.",
+      "imageUrl": null
+    },
+    {
+      "title": "Inside Mercedes' new 15,000sq ft Abu Dhabi F1 club designed by Restoration Hardware",
+      "link": "https://www.motorsport.com/f1/news/inside-mercedes-new-15000sq-ft-abu-dhabi-f1-club-designed-by-restoration-hardware/10882018/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "source": "Motorsport.com",
+      "pubDate": "2026-12-10T13:42:30+00:00",
+      "summary": "Mercedes ended its title-winning 2026 Formula 1 season with a new home for its guests at the Yas Marina Circuit, after luxury furniture brand Restoration Hardware (RH) redesigned the team's Abu Dhabi Club.<br>The space covered 15,000 square feet and took up a whole level of the Paddock Club building, with a terrace that provided guests with views down the main straight into Turn 1 and into the pit ...<a class='more' href='https://www.motorsport.com/f1/news/inside-mercedes-new-15000sq-ft-abu-dhabi-f1-club-designed-by-restoration-hardware/10882018/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www'>Keep reading</a>",
+      "imageUrl": "https://cdn-1.motorsport.com/images/amp/YN7vObP6/s6/andrea-kimi-antonelli-mercedes-a10882018-b708-2.jpg"
+    },
+    {
+      "title": "Rival F1 teams to run the 2027 London Marathon for charity",
+      "link": "https://www.motorsport.com/f1/news/rival-f1-teams-to-run-the-2027-london-marathon-for-charity/10882014/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "source": "Motorsport.com",
+      "pubDate": "2026-12-10T13:27:41+00:00",
+      "summary": "Formula 1's 11 teams will be racing against each other in the 2027 London Marathon on Saturday 24 April to raise money for charity.<br>Under the banner Racing Rivals Running Together, people representing each team, the commercial rights holder and the governing body will tackle the 2027 Double TCS London Marathon.<br>The F1 group will be raising money for the Grand Prix Trust and the Brain & Spine ...<a class='more' href='https://www.motorsport.com/f1/news/rival-f1-teams-to-run-the-2027-london-marathon-for-charity/10882014/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www'>Keep reading</a>",
+      "imageUrl": "https://cdn-1.motorsport.com/images/amp/6VyKNlVY/s6/race-start-qatar-gp-a10882014-b708-2.jpg"
+    },
+    {
+      "title": "Abu Dhabi Grand Prix sets new attendance record for second consecutive year",
+      "link": "https://www.motorsport.com/f1/news/abu-dhabi-grand-prix-sets-new-attendance-record-for-second-consecutive-year/10882011/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "source": "Motorsport.com",
+      "pubDate": "2026-12-10T13:12:29+00:00",
+      "summary": "The Abu Dhabi Grand Prix broke its own attendance record for the second year last weekend, with organiser Ethara putting the crowd at the Yas Marina Circuit at 205,000 across four days.<br>That beats the 203,000 who watched last year's three-way title decider between McLaren's Lando Norris and Oscar Piastri and Red Bull's Max Verstappen, which was a record of its own and up from 192,000 in ...<a class='more' href='https://www.motorsport.com/f1/news/abu-dhabi-grand-prix-sets-new-attendance-record-for-second-consecutive-year/10882011/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www'>Keep reading</a>",
+      "imageUrl": "https://cdn-1.motorsport.com/images/amp/6O7zV1P6/s6/oscar-piastri-mclaren-a10882011-b708-2.jpg"
+    },
+    {
+      "title": "\"This is my last contract\" – Why Sergio Perez will end his F1 career in 2029",
+      "link": "https://www.motorsport.com/f1/news/why-sergio-perez-will-end-his-f1-career-in-2029/10881936/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "source": "Motorsport.com",
+      "pubDate": "2026-12-10T13:00:02+00:00",
+      "summary": "Bucking the trend for drivers trying to stay on into their fourth decade, Cadillac driver Sergio Perez will not seek to remain in Formula 1 beyond his current contract.<br>Ahead of this year's Mexico Grand Prix, Perez announced an extension which will take him to the end of the 2029 season.<br>But it will then be very much \"three and done\", as Perez revealed in a round-table interview with select ...<a class='more' href='https://www.motorsport.com/f1/news/why-sergio-perez-will-end-his-f1-career-in-2029/10881936/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www'>Keep reading</a>",
+      "imageUrl": "https://cdn-1.motorsport.com/images/amp/6Alvv7oY/s6/sergio-perez-cadillac-racing.jpg"
+    },
+    {
+      "title": "Perez to end F1 career in 2029: \"This is my last chapter\"",
+      "link": "https://www.autosport.com/f1/news/perez-to-end-f1-career-in-2029/10881959/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
+      "source": "Autosport",
+      "pubDate": "2026-12-10T13:00:02+00:00",
+      "summary": "Bucking the trend for drivers trying to stay on into their fourth decade, Cadillac man Sergio Perez will not seek to remain in Formula 1 beyond his current contract.<br>Ahead of this year's Mexico Grand Prix, Perez announced an extension which will take him to the end of the 2029 season.<br>But it will then be very much \"three and done\", as Perez revealed in a round-table interview with select ...<a class='more' href='https://www.autosport.com/f1/news/perez-to-end-f1-career-in-2029/10881959/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk'>Keep reading</a>",
+      "imageUrl": "https://cdn-1.motorsport.com/images/amp/0kZXkdy6/s6/sergio-perez-cadillac-racing-2.jpg"
+    },
+    {
+      "title": "Sergio Perez confirms F1 retirement timeline: 'Every year feels like five'",
+      "link": "https://racingnews365.com/sergio-perez-confirms-f1-retirement-timeline-every-year-feels-like-five",
+      "source": "RacingNews365",
+      "pubDate": "2026-12-10T13:00:00+00:00",
+      "summary": "Seems like Sergio Perez is not prepared to hang around for too long.",
+      "imageUrl": null
+    },
+    {
+      "title": "Lewis Hamilton reveals the health fix that made him \"two and a half years younger\"",
+      "link": "https://www.motorsport.com/f1/news/lewis-hamilton-reveals-the-health-fix-that-made-him-two-and-a-half-years-younger/10882006/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "source": "Motorsport.com",
+      "pubDate": "2026-12-10T12:54:14+00:00",
+      "summary": "Seven-time Formula 1 champion Lewis Hamilton says his body now rates \"two and a half years younger\" after working on the one part of his routine he has never been good at: sleep.<br>The Ferrari driver, who turns 42 next month, was asked in his media session after the Abu Dhabi Grand Prix how he copes with burnout at the end of a long season.<br>\"Every morning I wake up, I stretch. If I can, I ice ...<a class='more' href='https://www.motorsport.com/f1/news/lewis-hamilton-reveals-the-health-fix-that-made-him-two-and-a-half-years-younger/10882006/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www'>Keep reading</a>",
+      "imageUrl": "https://cdn-1.motorsport.com/images/amp/YE9E8nMY/s6/lewis-hamilton-ferrari-a10882006-b704-2.jpg"
+    },
+    {
+      "title": "Ralf Schumacher admits Max Verstappen mistake: 'Definitely wasn't on my list!'",
+      "link": "https://racingnews365.com/ralf-schumacher-admits-max-verstappen-mistake-definitely-wasnt-on-my-list",
+      "source": "RacingNews365",
+      "pubDate": "2026-12-10T12:15:00+00:00",
+      "summary": "Ralf Schumacher was effusive in his praise for Max Verstappen after an emotional victory at the season-ending Abu Dhabi Grand Prix, a win the former F1 driver did not see coming.",
+      "imageUrl": null
+    },
+    {
+      "title": "FIA WMSC approves F1's return to V8s in 2030",
+      "link": "https://www.autosport.com/f1/news/wmsc-approves-f1-return-to-v8-in-2030/10881992/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
+      "source": "Autosport",
+      "pubDate": "2026-12-10T12:09:56+00:00",
+      "summary": "The last theoretical barrier to the return of V8 engines to Formula 1 has been cleared now that the FIA’s World Motor Sport Council has ratified a set of proposals agreed between the stakeholders earlier this month.<br>While the formula introduced this year was originally due to remain until the expiry of the current Concorde Agreement at the end of 2030, widespread dissatisfaction with the ...<a class='more' href='https://www.autosport.com/f1/news/wmsc-approves-f1-return-to-v8-in-2030/10881992/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk'>Keep reading</a>",
+      "imageUrl": "https://cdn-1.motorsport.com/images/amp/2GzGaxE0/s6/a-huge-fia-flag-flies-on-the-g-2.jpg"
+    },
+    {
+      "title": "F1’s return to V8 engines in 2030 confirmed",
+      "link": "https://www.motorsport.com/f1/news/f1s-return-to-v8-engines-in-2030-confirmed/10881988/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "source": "Motorsport.com",
+      "pubDate": "2026-12-10T12:07:43+00:00",
+      "summary": "The last theoretical barrier to the return of V8 engines to Formula 1 has been cleared now that the FIA’s World Motor Sport Council has ratified a set of proposals agreed between the stakeholders earlier this month.<br>While the formula introduced this year was originally due to remain until the expiry of the current Concorde Agreement at the end of 2030, widespread dissatisfaction with the ...<a class='more' href='https://www.motorsport.com/f1/news/f1s-return-to-v8-engines-in-2030-confirmed/10881988/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www'>Keep reading</a>",
+      "imageUrl": "https://cdn-1.motorsport.com/images/amp/6Al7yvNY/s6/lewis-hamilton-mercedes-f1-2.jpg"
+    },
+    {
+      "title": "F1 overcomes final hurdle for highly-anticipated V8 return",
+      "link": "https://racingnews365.com/f1-overcomes-final-hurdle-for-highly-anticipated-v8-return",
+      "source": "RacingNews365",
+      "pubDate": "2026-12-10T11:29:00+00:00",
+      "summary": "F1 has been given the green light to reintroduce V8 engines to the championship from 2030.",
+      "imageUrl": null
+    },
+    {
+      "title": "Red Bull’s Laurent Mekies calls McLaren’s Abu Dhabi one-stop “very ballsy”",
+      "link": "https://www.motorsport.com/f1/news/red-bulls-laurent-mekies-calls-mclarens-abu-dhabi-one-stop-very-ballsy/10881909/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "source": "Motorsport.com",
+      "pubDate": "2026-12-10T10:51:40+00:00",
+      "summary": "Red Bull and McLaren may be locked in an off-track dispute over third place in the 2026 constructors’ championship, but team principal Laurent Mekies had nothing but respect for how Woking played its hand at Yas Marina.<br>Arriving in Abu Dhabi deadlocked on 456 points, with Red Bull ahead on countback courtesy of Max Verstappen’s four prior victories to Lando Norris’s three, McLaren faced ...<a class='more' href='https://www.motorsport.com/f1/news/red-bulls-laurent-mekies-calls-mclarens-abu-dhabi-one-stop-very-ballsy/10881909/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www'>Keep reading</a>",
+      "imageUrl": "https://cdn-1.motorsport.com/images/amp/25dL5g90/s6/oscar-piastri-mclaren-max-vers-a10881909-b707-2.jpg"
+    },
+    {
+      "title": "Why Max Verstappen is skipping this week's Daytona test before Rolex 24 debut",
+      "link": "https://www.motorsport.com/f1/news/why-max-verstappen-is-skipping-daytona-test-before-rolex-24-debut/10881960/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "source": "Motorsport.com",
+      "pubDate": "2026-12-10T10:42:42+00:00",
+      "summary": "The No. 03 Verstappen Racing Mercedes-AMG GT3 was unveiled on Wednesday in blue and silver colours styled on Red Bull's drinks cans.<br>While it is due to run at the official two-day IMSA test in the hands of his team-mates, Jules Gounon and Dani Juncadella, Verstappen will be heading into his Rolex 24 debut without taking part in this week's testing.<br>After finishing the 2026 Formula 1 season ...<a class='more' href='https://www.motorsport.com/f1/news/why-max-verstappen-is-skipping-daytona-test-before-rolex-24-debut/10881960/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www'>Keep reading</a>",
+      "imageUrl": "https://cdn-1.motorsport.com/images/amp/Y9lNOEx2/s6/max-verstappen-red-bull-racing-a10881960-b708-2.jpg"
+    },
+    {
+      "title": "Senior F1 bosses offer first reaction to proposed fundamental rule shake-up",
+      "link": "https://racingnews365.com/senior-f1-bosses-offer-first-reaction-to-proposed-fundamental-rule-shake-up",
+      "source": "RacingNews365",
+      "pubDate": "2026-12-10T10:30:00+00:00",
+      "summary": "A fundamental shake-up to the F1 engine supply pipeline has been raised ahead of the return of V8s in 2030.",
+      "imageUrl": null
+    },
+    {
+      "title": "Formula E veteran issues 'never' declaration after four-year unhappiness",
+      "link": "https://racingnews365.com/formula-e-veteran-issues-never-declaration-after-four-year-unhappiness",
+      "source": "RacingNews365",
+      "pubDate": "2026-12-10T09:40:00+00:00",
+      "summary": "Jean-Eric Vergne is hungry for the 2027 Formula E season to get started.",
+      "imageUrl": null
+    },
+    {
+      "title": "\"Quite obvious\" where Ferrari must improve for F1 2027 - Vasseur",
+      "link": "https://www.autosport.com/f1/news/quite-obvious-where-ferrari-must-improve-for-f1-2027-vasseur/10881931/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
+      "source": "Autosport",
+      "pubDate": "2026-12-10T09:13:34+00:00",
+      "summary": "Fred Vaseur has claimed “it’s quite obvious” which weaknesses Ferrari needs to improve for the 2027 Formula 1 season because the transition is much easier than in 2026.<br>This year F1 introduced its latest regulation overhaul with significant changes to both the chassis and power unit, meaning teams were quite blind when developing their 2026 cars.<br>But the process for 2027 has been ...<a class='more' href='https://www.autosport.com/f1/news/quite-obvious-where-ferrari-must-improve-for-f1-2027-vasseur/10881931/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk'>Keep reading</a>",
+      "imageUrl": "https://cdn-1.motorsport.com/images/amp/2wlK8VVY/s6/charles-leclerc-ferrari-2.jpg"
+    },
+    {
+      "title": "Arrest warrant issued for British former F1 driver - On This Day",
+      "link": "https://racingnews365.com/arrest-warrant-issued-for-british-former-f1-driver-on-this-day",
+      "source": "RacingNews365",
+      "pubDate": "2026-12-10T09:10:00+00:00",
+      "summary": "On this day, 10 December, 2003, a warrant for the arrest of Eddie Irvine was issued after he failed to attend a court date in London.",
+      "imageUrl": null
+    },
+    {
+      "title": "Fred Vasseur: \"Quite obvious\" where Ferrari must improve for F1 2027",
+      "link": "https://www.motorsport.com/f1/news/fred-vasseur-quite-obvious-where-ferrari-must-improve-for-f1-2027/10881808/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "source": "Motorsport.com",
+      "pubDate": "2026-12-10T09:05:23+00:00",
+      "summary": "Fred Vaseur has claimed “it’s quite obvious” which weaknesses Ferrari needs to improve for the 2027 Formula 1 season because the transition is much easier than in 2026.<br>This year F1 introduced its latest regulation overhaul with significant changes to both the chassis and power unit, meaning teams were quite blind when developing their 2026 cars.<br>But the process for 2027 has been ...<a class='more' href='https://www.motorsport.com/f1/news/fred-vasseur-quite-obvious-where-ferrari-must-improve-for-f1-2027/10881808/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www'>Keep reading</a>",
+      "imageUrl": "https://cdn-1.motorsport.com/images/amp/YP74krG2/s6/lewis-hamilton-ferrari.jpg"
+    },
+    {
+      "title": "24 Hours of Daytona entry list revealed as Max Verstappen faces former F1 driver",
       "link": "https://racingnews365.com/max-verstappen-faces-former-f1-driver-as-24-hours-of-daytona-as-entry-list-revealed",
       "source": "RacingNews365",
       "pubDate": "2026-12-10T08:15:00+00:00",
@@ -675,294 +963,6 @@
       "pubDate": "2026-12-08T11:00:00+00:00",
       "summary": "Envision has added to its driver roster to boost the support for Maximilian Günther and Zak O'Sullivan",
       "imageUrl": null
-    },
-    {
-      "title": "McLaren launch refreshed plan to unearth future motorsport stars",
-      "link": "https://racingnews365.com/mclaren-launch-refreshed-plan-to-unearth-future-motorsport-stars",
-      "source": "RacingNews365",
-      "pubDate": "2026-12-08T10:45:00+00:00",
-      "summary": "Who will McLaren unearth next in its journey to find stars of the future?",
-      "imageUrl": null
-    },
-    {
-      "title": "Why Gianpiero Lambiase apologised to Max Verstappen before last F1 race together",
-      "link": "https://www.motorsport.com/f1/news/why-gianpiero-lambiase-apologised-to-max-verstappen-before-last-f1-race-together/10881445/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "source": "Motorsport.com",
-      "pubDate": "2026-12-08T10:31:17+00:00",
-      "summary": "Immediately after the Abu Dhabi Grand Prix, the final Formula 1 race for one of the most successful driver-race engineer partnerships of recent decades, Max Verstappen smiled: \"I won the first race with him and the last one. It's just perfect.\"<br>On both occasions, he did so from fourth on the grid, although it was anything but straightforward at the Yas Marina Circuit.<br>Read ...<a class='more' href='https://www.motorsport.com/f1/news/why-gianpiero-lambiase-apologised-to-max-verstappen-before-last-f1-race-together/10881445/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www'>Keep reading</a>",
-      "imageUrl": "https://cdn-1.motorsport.com/images/amp/YBVjgBJY/s6/max-verstappen-red-bull-racing.jpg"
-    },
-    {
-      "title": "Lando Norris given kick in the teeth after $10 million dollar McLaren punishment",
-      "link": "https://racingnews365.com/lando-norris-given-kick-in-the-teeth-after-10-million-dollar-mclaren-punishment",
-      "source": "RacingNews365",
-      "pubDate": "2026-12-08T10:05:00+00:00",
-      "summary": "McLaren continue to decide whether a Right of Review should be lodged against Lando Norris' penalty.",
-      "imageUrl": null
-    },
-    {
-      "title": "Ferrari focused on its chassis too much in F1 2026, Fred Vasseur admits",
-      "link": "https://www.motorsport.com/f1/news/ferrari-didnt-focus-on-its-2026-f1-engine-enough-fred-vasseur-admits/10881447/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "source": "Motorsport.com",
-      "pubDate": "2026-12-08T09:42:35+00:00",
-      "summary": "The end of the Formula 1 season is the time to take stock. Ferrari team principal Fred Vasseur waited until now to delve into some of the decisions that shaped Ferrari's 2026 project – decisions made long before the car even took to the track.<br>Throughout the campaign, there was much talk about the power unit's deficit to the competition, but Vasseur expanded on the issue in Abu Dhabi ...<a class='more' href='https://www.motorsport.com/f1/news/ferrari-didnt-focus-on-its-2026-f1-engine-enough-fred-vasseur-admits/10881447/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www'>Keep reading</a>",
-      "imageUrl": "https://cdn-1.motorsport.com/images/amp/0kZXJlV6/s6/lewis-hamilton-ferrari-2.jpg"
-    },
-    {
-      "title": "Mercedes nominated for prestigious sporting award after F1 title glory",
-      "link": "https://racingnews365.com/mercedes-nominated-for-prestigious-sporting-award-after-f1-title-glory",
-      "source": "RacingNews365",
-      "pubDate": "2026-12-08T09:10:00+00:00",
-      "summary": "Mercedes has been nominated for a prestigious sporting award - with Kimi Antonelli also in the running for an individual title.",
-      "imageUrl": null
-    },
-    {
-      "title": "Max Verstappen reveals trick to unbelievable Abu Dhabi overtakes",
-      "link": "https://racingnews365.com/max-verstappen-reveals-trick-to-unbelievable-abu-dhabi-overtakes",
-      "source": "RacingNews365",
-      "pubDate": "2026-12-08T08:15:00+00:00",
-      "summary": "Max Verstappen stunned his rivals on his way to a simply sensational Abu Dhabi victory.",
-      "imageUrl": null
-    },
-    {
-      "title": "Could McLaren have resisted the 'Max factor'? - F1 Q&A",
-      "link": "https://www.bbc.co.uk/sport/formula1/articles/c63dglvg12e5o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport",
-      "pubDate": "2026-12-08T07:37:54+00:00",
-      "summary": "BBC F1 correspondent Andrew Benson answers your latest questions after the season-closing Abu Dhabi Grand Prix.",
-      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5bb2/live/fb99d790-f1a4-11f1-b840-d5fc1d3f36fd.jpg"
-    },
-    {
-      "title": "Lewis Hamilton makes 'next step' vow after 'living with' Ferrari shortcoming",
-      "link": "https://racingnews365.com/lewis-hamilton-makes-next-step-vow-after-living-with-ferrari-shortcoming",
-      "source": "RacingNews365",
-      "pubDate": "2026-12-08T07:20:00+00:00",
-      "summary": "Lewis Hamilton shared his belief in Ferrari — and himself — to make improvements over the F1 off-season as they gear up for championship tilts next year.",
-      "imageUrl": null
-    },
-    {
-      "title": "Max Verstappen surprises Gianpiero Lambiase with heartfelt farewell gift",
-      "link": "https://racingnews365.com/max-verstappen-surprises-gianpiero-lambiase-with-heartfelt-farewell-gift",
-      "source": "RacingNews365",
-      "pubDate": "2026-12-08T06:25:00+00:00",
-      "summary": "Max Verstappen and Gianpiero Lambiase signed off their partnership at Red Bull with victory at the Abu Dhabi Grand Prix, and the Dutchman had a fitting present for his outgoing race engineer to mark the occasion.",
-      "imageUrl": null
-    },
-    {
-      "title": "F1 post-season testing begins days after Abu Dhabi 2026 finale",
-      "link": "https://racingnews365.com/f1-post-season-testing-begins-days-after-abu-dhabi-2026-finale",
-      "source": "RacingNews365",
-      "pubDate": "2026-12-08T05:30:00+00:00",
-      "summary": "The dust has still not settled on the 2026 season, but F1 teams are back in the swing of things with testing from Yas Marina.",
-      "imageUrl": null
-    },
-    {
-      "title": "McLaren voice 'strong disagreement' as Aston Martin lose former team boss - RacingNews365 Review",
-      "link": "https://racingnews365.com/mclaren-voice-strong-disagreement-as-aston-martin-lose-former-team-boss---racingnews365-review",
-      "source": "RacingNews365",
-      "pubDate": "2026-12-07T21:00:00+00:00",
-      "summary": "Check all the biggest stories of the day with the latest edition of the RacingNews365 Review!",
-      "imageUrl": null
-    },
-    {
-      "title": "The Oscar Piastri question haunting McLaren after constructors' heartbreak",
-      "link": "https://racingnews365.com/the-oscar-piastri-question-haunting-mclaren-after-constructors-heartbreak",
-      "source": "RacingNews365",
-      "pubDate": "2026-12-07T19:00:00+00:00",
-      "summary": "RacingNews365 takes a look at the timing of Oscar Piastri's pit-stop in the Abu Dhabi Grand Prix, and it is linked to Lando Norris's penalty, which cost the team third in the constructors'.",
-      "imageUrl": null
-    },
-    {
-      "title": "Liam Lawson given area to 'sharpen up' by Racing Bulls over F1 off-season",
-      "link": "https://racingnews365.com/liam-lawson-given-area-to-sharpen-up-by-racing-bulls-over-f1-off-season",
-      "source": "RacingNews365",
-      "pubDate": "2026-12-07T18:05:00+00:00",
-      "summary": "Liam Lawson has been one of the standout performers in F1 over the 2026 season, but that does not mean Racing Bulls has not spied areas where he can improve.",
-      "imageUrl": null
-    },
-    {
-      "title": "What was behind McLaren's late pitstop – and did it really cost Oscar Piastri the win?",
-      "link": "https://www.motorsport.com/f1/news/what-was-behind-mclarens-late-pitstop-and-did-it-really-cost-oscar-piastri-the-win/10881327/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "source": "Motorsport.com",
-      "pubDate": "2026-12-07T17:49:53+00:00",
-      "summary": "With three consecutive podium finishes, Oscar Piastri ended the 2026 Formula 1 season on a strong note. The closing stages of the season offer hope, although the question remains as to how much better things could have been. After all, victory appeared to be within reach in Abu Dhabi during the final race weekend of the year.<br>\"How much are they going to shorten the race by next year? Two or ...<a class='more' href='https://www.motorsport.com/f1/news/what-was-behind-mclarens-late-pitstop-and-did-it-really-cost-oscar-piastri-the-win/10881327/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www'>Keep reading</a>",
-      "imageUrl": "https://cdn-1.motorsport.com/images/amp/2dEoJN3Y/s6/oscar-piastri-mclaren-3.jpg"
-    },
-    {
-      "title": "McLaren’s strategy cost Oscar Piastri Abu Dhabi victory, says Jolyon Palmer",
-      "link": "https://www.motorsport.com/f1/news/mclarens-strategy-cost-oscar-piastri-abu-dhabi-victory-says-jolyon-palmer/10881355/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "source": "Motorsport.com",
-      "pubDate": "2026-12-07T17:30:14+00:00",
-      "summary": "Former Formula 1 driver and F1 TV pundit Jolyon Palmer believes McLaren's handling of its two drivers in the Abu Dhabi Grand Prix denied Oscar Piastri a victory that was within his reach.<br>The Australian driver finished second at the Yas Marina Circuit, 1.672 seconds behind Max Verstappen, after the Red Bull driver charged through the field on fresh soft tyres and passed him on the penultimate ...<a class='more' href='https://www.motorsport.com/f1/news/mclarens-strategy-cost-oscar-piastri-abu-dhabi-victory-says-jolyon-palmer/10881355/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www'>Keep reading</a>",
-      "imageUrl": "https://cdn-1.motorsport.com/images/amp/2y7QE8g6/s6/oscar-piastri-mclaren-a10881355-b706-2.jpg"
-    },
-    {
-      "title": "Charles Leclerc plans Maranello winter move with family to help Ferrari prepare for 2027",
-      "link": "https://www.motorsport.com/f1/news/charles-leclerc-plans-maranello-winter-move-with-family-to-help-ferrari-prepare-for-2027/10881352/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "source": "Motorsport.com",
-      "pubDate": "2026-12-07T17:12:17+00:00",
-      "summary": "Ferrari's Charles Leclerc revealed that he plans to temporarily move his family to Maranello during the winter break to prepare for the 2027 Formula 1 season.<br>The 29-year-old finished sixth in the drivers' championship in 2026, 21 points behind his team-mate Lewis Hamilton in fifth, and he is already looking ahead to 2027. While speaking during a fan event in Abu Dhabi, he shared what he will ...<a class='more' href='https://www.motorsport.com/f1/news/charles-leclerc-plans-maranello-winter-move-with-family-to-help-ferrari-prepare-for-2027/10881352/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www'>Keep reading</a>",
-      "imageUrl": "https://cdn-1.motorsport.com/images/amp/0R7BOyO2/s6/charles-leclerc-ferrari-a10881352-b704-2.jpg"
-    },
-    {
-      "title": "Liam Lawson job security questioned as Red Bull boss calls for investigation - International Media reacts",
-      "link": "https://racingnews365.com/liam-lawson-job-security-questioned-as-red-bull-boss-calls-for-investigation-international-media-reacts",
-      "source": "RacingNews365",
-      "pubDate": "2026-12-07T17:10:00+00:00",
-      "summary": "Find out how media from around the world reacted to the 2026 F1 Abu Dhabi Grand Prix.",
-      "imageUrl": null
-    },
-    {
-      "title": "Who is driving in F1's post-season Abu Dhabi test?",
-      "link": "https://www.motorsport.com/f1/news/who-is-driving-in-f1s-post-season-abu-dhabi-test-10881325/10881325/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "source": "Motorsport.com",
-      "pubDate": "2026-12-07T17:00:19+00:00",
-      "summary": "Formula 1 may have finished its racing for the 2026 campaign but teams and drivers remain in Abu Dhabi for the traditional post-season test.<br>It will take place at the Yas Marina Circuit on Tuesday 8 December and is something which dates back to 2009, when it was first held at Jerez on the south coast of Spain.<br>The day sees teams submit two cars each, one of which is a mule spec that will ...<a class='more' href='https://www.motorsport.com/f1/news/who-is-driving-in-f1s-post-season-abu-dhabi-test-10881325/10881325/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www'>Keep reading</a>",
-      "imageUrl": "https://cdn-1.motorsport.com/images/amp/25d3aAN0/s6/pierre-gasly-alpine.jpg"
-    },
-    {
-      "title": "The perfect end to F1 2026",
-      "link": "https://racer.com/2026/12/07/the-perfect-end-to-f1-2026",
-      "source": "RACER",
-      "pubDate": "2026-12-07T16:52:44+00:00",
-      "summary": "From a final win for one of the sport's greatest partnerships to a tense battle with lots on the line, the Formula 1 season finale in Abu Dhabi had it all.",
-      "imageUrl": "https://cdn-cs-images.racer.com/v3/assets/blte77f57883ea46be1/blt463d34f21a8d49a8/6b16ebb8b87a0c75f79627df/GettyImages-2308546667.jpg?environment=live"
-    },
-    {
-      "title": "Nico Rosberg names F1’s biggest 2026 regulation winners and losers",
-      "link": "https://www.motorsport.com/f1/news/rosberg-names-f1s-biggest-2026-regulation-winners-and-losers-and-warns-mercedes-development-rate-is/10879857/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "source": "Motorsport.com",
-      "pubDate": "2026-12-07T16:25:54+00:00",
-      "summary": "Formula 1’s 2026 technical overhaul did not merely shuffle the constructors’ pecking order - it reshaped which elite drivers thrive.<br>On the Sky Sports F1 Show, Nico Rosberg identified the clear winners and losers of the new rules and issued a blunt 2027 warning to Mercedes. <br>Asked why Lewis Hamilton revived his form in 2026 after previously appearing dulled by age over a single lap ...<a class='more' href='https://www.motorsport.com/f1/news/rosberg-names-f1s-biggest-2026-regulation-winners-and-losers-and-warns-mercedes-development-rate-is/10879857/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www'>Keep reading</a>",
-      "imageUrl": "https://cdn-1.motorsport.com/images/amp/YBVjRgJY/s6/george-russell-mercedes-andrea-a10879857-b708-3.jpg"
-    },
-    {
-      "title": "F1 drivers criticised for skipping end-of-season Abu Dhabi test",
-      "link": "https://racingnews365.com/f1-drivers-criticised-for-skipping-end-of-season-abu-dhabi-test",
-      "source": "RacingNews365",
-      "pubDate": "2026-12-07T16:20:00+00:00",
-      "summary": "There are a number of drivers who have decided not to take part.",
-      "imageUrl": null
-    },
-    {
-      "title": "Lewis Hamilton and Charles Leclerc praised for 'serene end to tumultuous' run of F1 races",
-      "link": "https://www.motorsport.com/f1/news/lewis-hamilton-and-charles-leclerc-praised-for-serene-end-to-tumultuous-run-of-f1-races/10881336/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "source": "Motorsport.com",
-      "pubDate": "2026-12-07T16:14:30+00:00",
-      "summary": "Former IndyCar Series driver and F1 TV pundit James Hinchcliffe applauded Lewis Hamilton and Charles Leclerc for ending their 2026 Formula 1 campaign on the right note after weeks of friction inside Ferrari.<br>Hamilton and Leclerc finished sixth and seventh at the Abu Dhabi Grand Prix. The pair swapped places on the pitwall's instruction after a virtual safety car, with the Maranello outfit ...<a class='more' href='https://www.motorsport.com/f1/news/lewis-hamilton-and-charles-leclerc-praised-for-serene-end-to-tumultuous-run-of-f1-races/10881336/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www'>Keep reading</a>",
-      "imageUrl": "https://cdn-1.motorsport.com/images/amp/2Qedx9O2/s6/charles-leclerc-ferrari-lewis-a10881336-b704-2.jpg"
-    },
-    {
-      "title": "Bittersweet end to Piastri's season after P2 in Abu Dhabi",
-      "link": "https://racer.com/2026/12/07/bittersweet-end-to-piastri-s-season-after-p2-in-abu-dhabi",
-      "source": "RACER",
-      "pubDate": "2026-12-07T16:09:30+00:00",
-      "summary": "Oscar Piastri ended the Formula 1 season with three consecutive podium finishes, but a win was achingly close in Abu Dhabi.",
-      "imageUrl": "https://cdn-cs-images.racer.com/v3/assets/blte77f57883ea46be1/blt94d96e6e31dcd06b/6b16dba3b614319c84759467/GettyImages-2308546500.jpg?environment=live"
-    },
-    {
-      "title": "Fernando Alonso: Aston Martin's F1 car was \"borderline unsafe\" in 2026",
-      "link": "https://www.motorsport.com/f1/news/fernando-alonso-aston-martins-f1-car-was-borderline-unsafe-in-2026/10881276/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "source": "Motorsport.com",
-      "pubDate": "2026-12-07T15:54:26+00:00",
-      "summary": "Fernando Alonso reckons his Aston Martin Formula 1 car was “borderline unsafe” in the 2026 campaign as he expressed his glee at the year being over.<br>The two-time champion has just experienced his worst season since his point-less rookie year with Minardi in 2001, scoring seven points across 23 grands prix.<br>There are various factors behind the struggles but the uncompetitive Honda engine ...<a class='more' href='https://www.motorsport.com/f1/news/fernando-alonso-aston-martins-f1-car-was-borderline-unsafe-in-2026/10881276/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www'>Keep reading</a>",
-      "imageUrl": "https://cdn-1.motorsport.com/images/amp/0mXyJe46/s6/fernando-alonso-aston-martin-r.jpg"
-    },
-    {
-      "title": "Krack to leave Aston Martin ahead of expected Wheatley arrival",
-      "link": "https://racer.com/2026/12/07/krack-to-leave-aston-martin-ahead-of-expected-wheatley-arrival",
-      "source": "RACER",
-      "pubDate": "2026-12-07T15:46:17+00:00",
-      "summary": "Mike Krack is leaving Aston Martin following the conclusion of the 2026 Formula 1 season, with former Audi team principal Jonathan Wheatley set to join in some capacity next year.",
-      "imageUrl": "https://cdn-cs-images.racer.com/v3/assets/blte77f57883ea46be1/blt75445551d979f3fd/6b16d55d907b6a215a13817d/GettyImages-2307159748.jpg?environment=live"
-    },
-    {
-      "title": "The 'elbows out' risk that helped decide F1's 'other' constructors' showdown",
-      "link": "https://racingnews365.com/the-elbows-out-risk-that-helped-decide-f1s-other-constructors-showdown",
-      "source": "RacingNews365",
-      "pubDate": "2026-12-07T15:30:00+00:00",
-      "summary": "It was all on the line for Oliver Bearman - and his \"elbows out\" risk reaped a reward worth millions for Haas.",
-      "imageUrl": null
-    },
-    {
-      "title": "Verstappen extra ‘ridiculous’ as McLaren face $10 million dollar decision",
-      "link": "https://racingnews365.com/verstappen-extra-ridiculous-as-mclaren-face-10-million-dollar-decision-2",
-      "source": "RacingNews365",
-      "pubDate": "2026-12-07T15:10:00+00:00",
-      "summary": "Join RacingNews365's Ian Parkes, Samuel Coop and Nick Golding as they dissect the season-ending Abu Dhabi Grand Prix! Max Verstappen’s latest unbelievable feat is a lead discussion, while whether McLaren should lodge a Right of Review ends the show.\n\nAlso in this week’s episode, the trio discuss whether Red Bull needs to get Isack Hadjar to control his emotions better, if Mercedes is already on alert for a tight 2027 and Ian is disturbed by a construction worker!",
-      "imageUrl": null
-    },
-    {
-      "title": "Audi to build new engine for F1 2028 amid plan to become title contender in 2030",
-      "link": "https://www.autosport.com/f1/news/audi-to-build-new-engine-for-f1-2028-amid-plan-to-become-title-contender-in-2030/10881312/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
-      "source": "Autosport",
-      "pubDate": "2026-12-07T15:00:47+00:00",
-      "summary": "Mattia Binotto has revealed that Audi is working on building a new engine for the 2028 Formula 1 season as it aims to be a championship contender by 2030.<br>The German marque made its F1 debut this year and finished in eighth place in the world constructors' standings with 29 points, with its factory power unit a clear weakness compared to its rivals.<br>It was deemed over 4% down on benchmark ...<a class='more' href='https://www.autosport.com/f1/news/audi-to-build-new-engine-for-f1-2028-amid-plan-to-become-title-contender-in-2030/10881312/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk'>Keep reading</a>",
-      "imageUrl": "https://cdn-1.motorsport.com/images/amp/6O7zVXX6/s6/nico-hulkenberg-audi-f1-team-2.jpg"
-    },
-    {
-      "title": "Max Verstappen emotionally charged as McLaren suffer penalty heartbreak – Abu Dhabi GP Winners and Losers",
-      "link": "https://racingnews365.com/max-verstappen-emotionally-charged-as-mclaren-suffer-penalty-heartbreak-abu-dhabi-gp-winners-and-losers",
-      "source": "RacingNews365",
-      "pubDate": "2026-12-07T14:40:00+00:00",
-      "summary": "Check out who made RacingNews365's Winners and Losers lists from the season-ending Abu Dhabi GP.",
-      "imageUrl": null
-    },
-    {
-      "title": "\"I'll disconnect the radio\" - What was behind Charles Leclerc's Ferrari team order frustration",
-      "link": "https://www.motorsport.com/f1/news/ill-disconnect-the-radio-what-was-behind-charles-leclercs-team-order-frustration/10881239/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "source": "Motorsport.com",
-      "pubDate": "2026-12-07T14:31:19+00:00",
-      "summary": "For Lewis Hamilton, Ferrari's team tactics at the Abu Dhabi Grand Prix where he ultimately came out on top to finish 1.2 seconds ahead of Charles Leclerc in sixth, were \"a good experiment from the team's perspective\". Leclerc also insisted after the race that the position swaps between the two drivers were \"nothing special\". But the team radio told a rather different story.<br>The \"experiment\" ...<a class='more' href='https://www.motorsport.com/f1/news/ill-disconnect-the-radio-what-was-behind-charles-leclercs-team-order-frustration/10881239/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www'>Keep reading</a>",
-      "imageUrl": "https://cdn-1.motorsport.com/images/amp/63QaROg2/s6/charles-leclerc-ferrari.jpg"
-    },
-    {
-      "title": "Nico Rosberg on George Russell’s “rock bottom” 2026 and what he needs to bounce back",
-      "link": "https://www.motorsport.com/f1/news/not-just-bad-luck-rosberg-gives-blunt-verdict-on-george-russells-rock-bottom-2026-behind-kimi-anton/10879849/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "source": "Motorsport.com",
-      "pubDate": "2026-12-07T14:30:57+00:00",
-      "summary": "When George Russell won March’s Australian Grand Prix from pole to lead a Mercedes 1–2 in Melbourne, he looked ready to rule Formula 1’s new era.<br>Eight months later, he finished third in the championship, 148 points behind title winner Kimi Antonelli - and 2016 champion Nico Rosberg refuses to blame bad luck alone. <br>Speaking on the Sky Sports F1 podcast marking the 10th anniversary of ...<a class='more' href='https://www.motorsport.com/f1/news/not-just-bad-luck-rosberg-gives-blunt-verdict-on-george-russells-rock-bottom-2026-behind-kimi-anton/10879849/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www'>Keep reading</a>",
-      "imageUrl": "https://cdn-1.motorsport.com/images/amp/2GdKZbEY/s6/george-russell-mercedes-andrea-a10879849-b705-2.jpg"
-    },
-    {
-      "title": "Jolyon Palmer calls for faster F1 stewarding following Lando Norris investigation",
-      "link": "https://www.motorsport.com/f1/news/jolyon-palmer-calls-for-change-to-f1-stewarding-following-lando-norris-investigation/10881303/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "source": "Motorsport.com",
-      "pubDate": "2026-12-07T14:17:10+00:00",
-      "summary": "Former Formula 1 driver and F1 TV pundit Jolyon Palmer has called for Formula 1's stewards to reach their verdicts faster, after the investigation into Lando Norris left the final order of the Abu Dhabi Grand Prix, and the constructors' championship, unsettled for hours.<br>Norris left the track at Turn 6 while fighting Russell late in the race at the Yas Marina Circuit and stayed ahead, before ...<a class='more' href='https://www.motorsport.com/f1/news/jolyon-palmer-calls-for-change-to-f1-stewarding-following-lando-norris-investigation/10881303/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www'>Keep reading</a>",
-      "imageUrl": "https://cdn-1.motorsport.com/images/amp/6b8ZJww2/s6/lando-norris-mclaren-a10881303-b706-2.jpg"
-    },
-    {
-      "title": "Fernando Alonso makes shocking 'borderline unsafe' Aston Martin declaration",
-      "link": "https://racingnews365.com/fernando-alonso-makes-shocking-borderline-unsafe-aston-martin-declaration",
-      "source": "RacingNews365",
-      "pubDate": "2026-12-07T13:50:00+00:00",
-      "summary": "Fernando Alonso will be relieved to see the end of the AMR26!",
-      "imageUrl": null
-    },
-    {
-      "title": "Red Bull remain coy over true intentions as Mercedes suffer costly delay",
-      "link": "https://racingnews365.com/red-bull-remain-coy-over-true-intentions-as-mercedes-suffer-costly-delay",
-      "source": "RacingNews365",
-      "pubDate": "2026-12-07T13:00:00+00:00",
-      "summary": "Red Bull's strategy meant Mercedes could not release Kimi Antonelli immediately after his first pit-stop was completed at the Abu Dhabi Grand Prix.",
-      "imageUrl": null
-    },
-    {
-      "title": "Zak Brown releases statement after late Lando Norris penalty cost McLaren P3 in championship",
-      "link": "https://www.motorsport.com/f1/news/zak-brown-releases-statement-after-late-lando-norris-penalty-cost-mclaren-p3-in-championship/10881279/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "source": "Motorsport.com",
-      "pubDate": "2026-12-07T12:25:34+00:00",
-      "summary": "McLaren Racing CEO Zak Brown has released a statement following Lando Norris's Abu Dhabi Grand Prix penalty, which dropped the Woking outfit to fourth in the Formula 1 constructors' championship.<br>Norris crossed the line fourth after a late scrap with Mercedes' George Russell, but left the track at Turn 6 while defending. The stewards accepted that he had done so to avoid a collision, and noted ...<a class='more' href='https://www.motorsport.com/f1/news/zak-brown-releases-statement-after-late-lando-norris-penalty-cost-mclaren-p3-in-championship/10881279/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www'>Keep reading</a>",
-      "imageUrl": "https://cdn-1.motorsport.com/images/amp/6x7LrQ8Y/s6/zak-brown-mclaren-a10881279-b706-2.jpg"
-    },
-    {
-      "title": "Max Verstappen: \"I'm not touching this car ever again, maybe only to clean it\"",
-      "link": "https://www.motorsport.com/f1/news/max-verstappen-im-not-touching-this-car-ever-again-maybe-only-to-clean-it/10881211/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "source": "Motorsport.com",
-      "pubDate": "2026-12-07T12:22:00+00:00",
-      "summary": "The Abu Dhabi Grand Prix brought an eventful Formula 1 season to a close. It was a season that began in Bahrain, where several drivers were highly critical of the new technical regulations and Max Verstappen even described the engine formula as \"Formula E on steroids\".<br>Following the 'refinements' introduced by the FIA ahead of the Miami Grand Prix, the racing at least appears to have become ...<a class='more' href='https://www.motorsport.com/f1/news/max-verstappen-im-not-touching-this-car-ever-again-maybe-only-to-clean-it/10881211/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www'>Keep reading</a>",
-      "imageUrl": "https://cdn-1.motorsport.com/images/amp/YBVjdjBY/s6/max-verstappen-red-bull-racing.jpg"
     }
   ]
 }
