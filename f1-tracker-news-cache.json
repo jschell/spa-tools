@@ -1,9 +1,25 @@
 {
-  "updatedAt": "2026-12-22T00:41:29.768454+00:00",
+  "updatedAt": "2026-12-22T07:04:55.524139+00:00",
   "failedSources": [
     "Formula 1"
   ],
   "items": [
+    {
+      "title": "Ferrari refute popular belief in 'big name' team boss rejection",
+      "link": "https://racingnews365.com/ferrari-refute-popular-belief-in-big-name-team-boss-rejection",
+      "source": "RacingNews365",
+      "pubDate": "2026-12-22T06:25:00+00:00",
+      "summary": "Ferrari CEO Benedetto Vigna has dismissed the suggestion that whoever takes over the team principal vacancy at the Scuderia will not be handed sufficient authority to make the changes they deem necessary.",
+      "imageUrl": null
+    },
+    {
+      "title": "Zak Brown hails new F1 initiative as Max Verstappen voices opposition",
+      "link": "https://racingnews365.com/zak-brown-hails-new-f1-initiative-as-max-verstappen-voices-opposition",
+      "source": "RacingNews365",
+      "pubDate": "2026-12-22T05:30:00+00:00",
+      "summary": "There is set to be even more data available to broadcast next year after F1 announced a new collaboration.",
+      "imageUrl": null
+    },
     {
       "title": "Lawson eyes exciting opportunity as Leclerc addresses Hamilton's Ferrari contract - RacingNews365 Review",
       "link": "https://racingnews365.com/lawson-eyes-exciting-opportunity-as-leclerc-addresses-hamiltons-ferrari-contract-racingnews365-review",
@@ -947,22 +963,6 @@
       "pubDate": "2026-12-18T09:20:57+00:00",
       "summary": "Ferrari's long-standing head of track engineering Matteo Togninalli has left the Formula 1 squad in what is the second major departure following the exit of team principal Fred Vasseur.<br>Togninalli has been a key figure of Ferrari for decades, first joining the Scuderia straight out of university in 2003. Starting in vehicle dynamics, the 49-year-old grew into the roles of race performance ...<a class='more' href='https://www.autosport.com/f1/news/key-ferrari-f1-engineer-matteo-togninalli-departs-maranello/10883646/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk'>Keep reading</a>",
       "imageUrl": "https://cdn-1.motorsport.com/images/amp/6lmdloK0/s6/matteo-togninalli-ferrari-head-2.jpg"
-    },
-    {
-      "title": "Key Ferrari F1 engineer Matteo Togninalli departs Maranello",
-      "link": "https://www.motorsport.com/f1/news/key-ferrari-engineer-matteo-togninalli-departs-maranello/10883642/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "source": "Motorsport.com",
-      "pubDate": "2026-12-18T09:16:42+00:00",
-      "summary": "Ferrari's long-standing head of track engineering Matteo Togninalli has left the Formula 1 squad in what is the second major departure following the exit of team principal Fred Vasseur.<br>Togninalli has been a key figure of Ferrari for decades, first joining the Scuderia straight out of university in 2003. Starting in vehicle dynamics, the 49-year-old grew into the roles of race performance ...<a class='more' href='https://www.motorsport.com/f1/news/key-ferrari-engineer-matteo-togninalli-departs-maranello/10883642/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www'>Keep reading</a>",
-      "imageUrl": "https://cdn-1.motorsport.com/images/amp/6lmdloK0/s6/matteo-togninalli-ferrari-head-2.jpg"
-    },
-    {
-      "title": "Former F1 driver facing lengthy prison sentence in major fraud case",
-      "link": "https://racingnews365.com/former-f1-driver-facing-lengthy-prison-sentence-in-major-fraud-case",
-      "source": "RacingNews365",
-      "pubDate": "2026-12-18T09:10:00+00:00",
-      "summary": "A trial involving former F1 driver Adrian Sutil opened earlier this week.",
-      "imageUrl": null
     }
   ]
 }
