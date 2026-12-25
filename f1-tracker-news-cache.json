@@ -1,9 +1,17 @@
 {
-  "updatedAt": "2026-12-25T16:37:35.763860+00:00",
+  "updatedAt": "2026-12-25T21:38:29.780114+00:00",
   "failedSources": [
     "Formula 1"
   ],
   "items": [
+    {
+      "title": "Seven moments that made Liam Lawson one of F1’s stars of 2026",
+      "link": "https://racingnews365.com/how-liam-lawson-silenced-his-critics-with-seven-outstanding-f1-performances",
+      "source": "RacingNews365",
+      "pubDate": "2026-12-25T17:00:00+00:00",
+      "summary": "From an unexpected Red Bull return to a remarkable achievement in Las Vegas, Liam Lawson enjoyed a 2026 F1 season that will live long in the memory. RacingNews365 looks back at seven of the New Zealander's finest moments.",
+      "imageUrl": null
+    },
     {
       "title": "Martin Brundle: Lewis Hamilton has been “a one-man show in Team Lewis” at Ferrari",
       "link": "https://www.motorsport.com/f1/news/martin-brundle-lewis-hamilton-has-been-a-one-man-show-in-team-lewis-at-ferrari/10884780/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
@@ -955,14 +963,6 @@
       "pubDate": "2026-12-21T14:00:00+00:00",
       "summary": "Alex Albon has opened up on Williams' horror 2026 F1 campaign but also how the team is pushing to bounce back in 2027, speaking in an exclusive RacingNews365 interview.",
       "imageUrl": null
-    },
-    {
-      "title": "Changes at the top, and a new focus on Honda partnership for Aston Martin",
-      "link": "https://racer.com/2026/12/21/changes-at-the-top-and-a-new-focus-on-honda-partnership-for-aston-martin",
-      "source": "RACER",
-      "pubDate": "2026-12-21T13:48:55+00:00",
-      "summary": "After a chastening 2026 F1 season, Aston Martin is parting with Chief Strategy Officer Andy Cowell and bringing David George on deck to manage the team's partnership with Honda.",
-      "imageUrl": "https://cdn-cs-images.racer.com/v3/assets/blte77f57883ea46be1/bltc17e9b416b73c1c6/6b2930525150366c7bc33e6c/GettyImages-2308379511.jpg?environment=live"
     }
   ]
 }
