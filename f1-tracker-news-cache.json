@@ -1,9 +1,25 @@
 {
-  "updatedAt": "2026-12-31T00:08:37.888514+00:00",
+  "updatedAt": "2026-12-31T06:31:51.701790+00:00",
   "failedSources": [
     "Formula 1"
   ],
   "items": [
+    {
+      "title": "Oscar Piastri collects unwanted accolade as 'King Kimi' rides euphoric rise",
+      "link": "https://racingnews365.com/oscar-piastri-collects-unwanted-accolade-as-king-kimi-rides-euphoric-rise",
+      "source": "RacingNews365",
+      "pubDate": "2026-12-31T06:25:00+00:00",
+      "summary": "The 2026 F1 season saw some huge point swings compared to how the standings looked at the end of 2025.",
+      "imageUrl": null
+    },
+    {
+      "title": "Max Verstappen set to face unique challenge at Daytona",
+      "link": "https://racingnews365.com/max-verstappen-set-to-face-unique-challenge-at-daytona",
+      "source": "RacingNews365",
+      "pubDate": "2026-12-31T05:30:00+00:00",
+      "summary": "Max Verstappen is used to having a lot of attention focused on him, but things may be taken to a new level when he races at Daytona in January.",
+      "imageUrl": null
+    },
     {
       "title": "Lando Norris recognised by King Charles III in 2027 New Year Honours",
       "link": "https://racingnews365.com/lando-norris-recognised-by-king-charles-iii-in-2027-new-year-honours",
@@ -947,22 +963,6 @@
       "pubDate": "2026-12-27T09:44:35+00:00",
       "summary": "In the build-up to the sweeping changes to the technical regulations, both on the chassis and power unit sides, there were two major concerns in the Formula 1 paddock.<br>Firstly, there were fears that racing would become more artificial due to the increased focus on electrical power and the fact that the 2026 cars are fundamentally ‘energy starved’. Secondly, there were concerns about one ...<a class='more' href='https://www.motorsport.com/f1/news/the-one-aspect-of-f1s-rule-change-that-hasnt-been-as-bad-as-feared/10885033/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www'>Keep reading</a>",
       "imageUrl": "https://cdn-1.motorsport.com/images/amp/68Vw5eX2/s6/lando-norris-mclaren-2.jpg"
-    },
-    {
-      "title": "Rally veteran facing prison sentence in long-running fraud case",
-      "link": "https://racingnews365.com/rally-veteran-facing-prison-sentence-in-long-running-fraud-case",
-      "source": "RacingNews365",
-      "pubDate": "2026-12-27T09:10:00+00:00",
-      "summary": "A ruling is set to be made in January in a case involving rally veteran Jari-Matti Latvala.",
-      "imageUrl": null
-    },
-    {
-      "title": "Charles Leclerc rejects F1 myth after major life change",
-      "link": "https://racingnews365.com/charles-leclerc-rejects-f1-myth-after-major-life-change",
-      "source": "RacingNews365",
-      "pubDate": "2026-12-27T08:15:00+00:00",
-      "summary": "Charles Leclerc embarked on a new life challenge earlier this year when he became a father for the first time.",
-      "imageUrl": null
     }
   ]
 }
