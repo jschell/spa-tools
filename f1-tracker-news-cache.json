@@ -1,9 +1,17 @@
 {
-  "updatedAt": "2026-12-31T21:25:23.868665+00:00",
+  "updatedAt": "2027-01-01T02:12:05.093537+00:00",
   "failedSources": [
     "Formula 1"
   ],
   "items": [
+    {
+      "title": "RacingNews365 wishes you a happy and healthy 2027!",
+      "link": "https://racingnews365.com/racingnews365-wishes-you-a-happy-and-healthy-2027",
+      "source": "RacingNews365",
+      "pubDate": "2027-01-01T00:01:00+00:00",
+      "summary": "The entire RacingNews365 editorial team wishes everyone a happy, healthy, and above all, exciting 2027!",
+      "imageUrl": null
+    },
     {
       "title": "Max Verstappen tops Lewis Hamilton in lucrative war as high target moved again - RacingNews365 Review",
       "link": "https://racingnews365.com/max-verstappen-tops-lewis-hamilton-in-lucrative-war-as-high-target-moved-again---racingnews365-review",
@@ -955,14 +963,6 @@
       "pubDate": "2026-12-28T11:00:00+00:00",
       "summary": "Kimi Antonelli endured a painful F1 campaign in 2025 before rising to championship success this year.",
       "imageUrl": null
-    },
-    {
-      "title": "The hidden reasons that affected Alpine's 2026 F1 season",
-      "link": "https://www.motorsport.com/f1/news/the-hidden-factors-that-affected-alpines-2026-f1-season/10885195/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "source": "Motorsport.com",
-      "pubDate": "2026-12-28T10:30:02+00:00",
-      "summary": "\"The last walk of shame of the year!\" With those words, Pierre Gasly walked into the Formula 1 paddock at the Yas Marina Circuit in Abu Dhabi on Sunday morning.<br>The Frenchman was referring to the fact that Alpine’s hospitality unit, alongside Cadillac’s, was located at the very end of the F1 paddock. It was a consequence of the 2025 constructors’ standings, in which the French outfit ...<a class='more' href='https://www.motorsport.com/f1/news/the-hidden-factors-that-affected-alpines-2026-f1-season/10885195/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www'>Keep reading</a>",
-      "imageUrl": "https://cdn-1.motorsport.com/images/amp/2wlEneWY/s6/pierre-gasly-alpine-a526-2.jpg"
     }
   ]
 }
